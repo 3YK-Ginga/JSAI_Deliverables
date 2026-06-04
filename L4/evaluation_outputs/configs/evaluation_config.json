@@ -1,0 +1,51 @@
+{
+  "outputs_dir": "outputs",
+  "labels_dir": "labels",
+  "output_dir": "evaluation_outputs",
+  "self_report_labels": [
+    "neutral",
+    "agree",
+    "disagree",
+    "confused"
+  ],
+  "label_order": [
+    "agree",
+    "disagree",
+    "confused",
+    "neutral"
+  ],
+  "evaluation_schemes": [
+    "strict",
+    "context_aware"
+  ],
+  "evaluation_methods": [
+    "row_level",
+    "duration_weighted"
+  ],
+  "overlap_thresholds": [
+    0.3,
+    0.5,
+    0.7
+  ],
+  "primary_overlap_threshold": 0.5,
+  "primary_scheme": "context_aware",
+  "primary_method": "row_level",
+  "bootstrap_n": 2000,
+  "bootstrap_seed": 42,
+  "strict_map": {
+    "受容・安定聴取": "agree",
+    "不同意・抵抗": "disagree",
+    "判断保留・思考中": "confused",
+    "抑制的聴取": "neutral",
+    "関与・反応": "ambiguous",
+    "緊張・防衛": "ambiguous",
+    "推定不可": "ambiguous"
+  },
+  "context_aware_base_map": {
+    "受容・安定聴取": "agree",
+    "不同意・抵抗": "disagree",
+    "判断保留・思考中": "confused",
+    "抑制的聴取": "neutral",
+    "推定不可": "ambiguous"
+  }
+}

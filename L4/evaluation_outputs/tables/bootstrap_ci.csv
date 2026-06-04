@@ -1,0 +1,3 @@
+﻿metric,mean,ci_low,ci_high,n_sessions,n_bootstrap,evaluation_scheme,evaluation_method,overlap_threshold,warning
+macro_f1,0.2922029954552308,0.24745652642063043,0.34255698005698004,4,2000,context_aware,row_level,0.5,セッション数=4 と少なく、信頼区間は不安定で予備的である
+cohen_kappa,0.11328695744835708,0.01684461056266018,0.20982959116506983,4,2000,context_aware,row_level,0.5,セッション数=4 と少なく、信頼区間は不安定で予備的である

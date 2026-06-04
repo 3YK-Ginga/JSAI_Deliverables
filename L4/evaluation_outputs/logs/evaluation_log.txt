@@ -1,0 +1,21 @@
+2026-06-04 10:55:02,784 INFO === evaluate_ccm 開始 ===
+2026-06-04 10:55:02,793 WARNING [WARNING] 20220117_session1 (ccm_only): セッションファイルの片方が欠損 ccm_only
+2026-06-04 10:55:02,793 WARNING [WARNING] 20220117_session2 (ccm_only): セッションファイルの片方が欠損 ccm_only
+2026-06-04 10:55:02,793 WARNING [WARNING] 20220117_session3 (ccm_only): セッションファイルの片方が欠損 ccm_only
+2026-06-04 10:55:02,793 WARNING [WARNING] 20220117_session4 (ccm_only): セッションファイルの片方が欠損 ccm_only
+2026-06-04 10:55:02,793 WARNING [WARNING] 20220117_session5 (ccm_only): セッションファイルの片方が欠損 ccm_only
+2026-06-04 10:55:02,793 WARNING [WARNING] 20220117_session6 (ccm_only): セッションファイルの片方が欠損 ccm_only
+2026-06-04 10:55:02,794 WARNING [WARNING] 20220225_session1 (ccm_only): セッションファイルの片方が欠損 ccm_only
+2026-06-04 10:55:02,794 WARNING [WARNING] 20220225_session2 (ccm_only): セッションファイルの片方が欠損 ccm_only
+2026-06-04 10:55:02,794 WARNING [WARNING] 20220227_session1 (ccm_only): セッションファイルの片方が欠損 ccm_only
+2026-06-04 10:55:02,795 WARNING [WARNING] 20220227_session2 (ccm_only): セッションファイルの片方が欠損 ccm_only
+2026-06-04 10:55:02,795 WARNING [WARNING] 20220227_session3 (ccm_only): セッションファイルの片方が欠損 ccm_only
+2026-06-04 10:55:02,795 WARNING [WARNING] 20220227_session4 (ccm_only): セッションファイルの片方が欠損 ccm_only
+2026-06-04 10:55:15,987 INFO [研究上の注意] 本評価はL4の絶対的な正解率ではなく、本人自己申告4分類(self-report reference label)に対する一致度・収束的妥当性の予備的評価である。
+2026-06-04 10:55:15,987 INFO [研究上の注意] 本人申告区間とCCM区間は異なるため、時間重なりによって対応付けている。
+2026-06-04 10:55:15,987 INFO [研究上の注意] strict方式では曖昧なL4を除外するため、精度と同時にカバレッジ(評価対象率)を確認する必要がある。
+2026-06-04 10:55:15,987 INFO [研究上の注意] context_aware方式はL2や反駁文脈を利用するため、strict方式より評価対象率は上がるが、射影規則への依存が増える。
+2026-06-04 10:55:15,987 INFO [研究上の注意] 対応セッション数=4 と少なく、結果は予備的評価として扱う必要がある。
+2026-06-04 10:55:15,987 INFO [研究上の注意] 自己申告の disagree/confused は希少かつL4と収束しにくいため、4クラスに加えて統合粒度(merge3_valence / binary_agree)でもバランスを確認すること。希少クラスの精度を4セッションに合わせて無理に上げると過剰適合になる。
+2026-06-04 10:55:15,987 INFO [研究上の注意] LOSO(leave-one-session-out)の held-out 指標とtrain指標の差(汎化ギャップ)を確認し、セッション間ばらつきが大きい場合はルール調整の効果をノイズと区別すること。
+2026-06-04 10:55:16,003 INFO === evaluate_ccm 終了 ===

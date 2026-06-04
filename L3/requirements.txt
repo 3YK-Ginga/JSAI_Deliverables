@@ -1,0 +1,25 @@
+# L3 notebook environment (Windows, Python 3.12, NVIDIA GPU / CUDA required).
+# torch must be the CUDA build; install it separately first, e.g.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu126
+#
+# IMPORTANT: mediapipe>=0.10.30 REMOVED the legacy Solutions API
+# (mediapipe.solutions.face_mesh / .pose) that this notebook requires.
+# Pin mediapipe==0.10.21, which forces numpy<2, which in turn requires
+# the numpy-1.x-compatible opencv build (4.11.x), NOT opencv-python>=4.13.
+mediapipe==0.10.21
+numpy==1.26.4
+opencv-python==4.11.0.86
+scipy
+scikit-learn
+pandas
+matplotlib
+seaborn
+tqdm
+joblib
+pyarrow
+psutil
+# For running the notebook headless / verification:
+nbconvert
+nbformat
+ipykernel
+jupyter_client

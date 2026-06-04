@@ -1,0 +1,17 @@
+﻿date,session,status,problems,csv_issues,n_utterances
+20220117,session1,OK,,,21
+20220117,session2,OK,,,21
+20220117,session3,OK,,,22
+20220117,session4,OK,,,27
+20220117,session5,OK,,,16
+20220117,session6,OK,,,28
+20220225,session1,OK,,,21
+20220225,session2,OK,,,28
+20220227,session1,OK,,,27
+20220227,session2,OK,,,17
+20220227,session3,OK,,,20
+20220227,session4,OK,,,30
+20251125,session1,OK,,,39
+20251125,session2,OK,,,32
+20251125,session3,OK,,,44
+20251125,session4,OK,,,36

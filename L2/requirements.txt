@@ -1,0 +1,8 @@
+# 仮想環境 (.venv) 用の依存関係
+# torch / torchaudio は CUDA(cu124) 版を別途インストールしてください:
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu124
+# （CPU のみの環境では index-url なしで `pip install torch torchaudio`）
+
+stable-ts
+pandas
+# 別途: PATH に ffmpeg が必要です

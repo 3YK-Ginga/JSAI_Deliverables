@@ -1,0 +1,17 @@
+﻿session_key,date,session_num,ccm_path,label_path,status
+20220117_session1,20220117,1,outputs\20220117_session1_CCM.csv,,ccm_only
+20220117_session2,20220117,2,outputs\20220117_session2_CCM.csv,,ccm_only
+20220117_session3,20220117,3,outputs\20220117_session3_CCM.csv,,ccm_only
+20220117_session4,20220117,4,outputs\20220117_session4_CCM.csv,,ccm_only
+20220117_session5,20220117,5,outputs\20220117_session5_CCM.csv,,ccm_only
+20220117_session6,20220117,6,outputs\20220117_session6_CCM.csv,,ccm_only
+20220225_session1,20220225,1,outputs\20220225_session1_CCM.csv,,ccm_only
+20220225_session2,20220225,2,outputs\20220225_session2_CCM.csv,,ccm_only
+20220227_session1,20220227,1,outputs\20220227_session1_CCM.csv,,ccm_only
+20220227_session2,20220227,2,outputs\20220227_session2_CCM.csv,,ccm_only
+20220227_session3,20220227,3,outputs\20220227_session3_CCM.csv,,ccm_only
+20220227_session4,20220227,4,outputs\20220227_session4_CCM.csv,,ccm_only
+20251125_session1,20251125,1,outputs\20251125_session1_CCM.csv,labels\20251125_session1_label.csv,matched
+20251125_session2,20251125,2,outputs\20251125_session2_CCM.csv,labels\20251125_session2_label.csv,matched
+20251125_session3,20251125,3,outputs\20251125_session3_CCM.csv,labels\20251125_session3_label.csv,matched
+20251125_session4,20251125,4,outputs\20251125_session4_CCM.csv,labels\20251125_session4_label.csv,matched

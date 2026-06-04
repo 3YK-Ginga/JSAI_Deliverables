@@ -1,0 +1,13 @@
+﻿session_key,file_type,level,issue,detail
+20220117_session1,ccm_only,WARNING,セッションファイルの片方が欠損,ccm_only
+20220117_session2,ccm_only,WARNING,セッションファイルの片方が欠損,ccm_only
+20220117_session3,ccm_only,WARNING,セッションファイルの片方が欠損,ccm_only
+20220117_session4,ccm_only,WARNING,セッションファイルの片方が欠損,ccm_only
+20220117_session5,ccm_only,WARNING,セッションファイルの片方が欠損,ccm_only
+20220117_session6,ccm_only,WARNING,セッションファイルの片方が欠損,ccm_only
+20220225_session1,ccm_only,WARNING,セッションファイルの片方が欠損,ccm_only
+20220225_session2,ccm_only,WARNING,セッションファイルの片方が欠損,ccm_only
+20220227_session1,ccm_only,WARNING,セッションファイルの片方が欠損,ccm_only
+20220227_session2,ccm_only,WARNING,セッションファイルの片方が欠損,ccm_only
+20220227_session3,ccm_only,WARNING,セッションファイルの片方が欠損,ccm_only
+20220227_session4,ccm_only,WARNING,セッションファイルの片方が欠損,ccm_only

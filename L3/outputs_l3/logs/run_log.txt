@@ -1,0 +1,1001 @@
+2026-06-03 03:47:57,632 | INFO | ============================================================
+2026-06-03 03:47:57,634 | INFO | L3 run started. DEBUG=False OUTPUT_ROOT=d:\labv2\L3\outputs_l3
+2026-06-03 03:47:57,636 | INFO | Library versions: {'torch': '2.12.0+cu126', 'cv2': '4.11.0', 'mediapipe': '0.10.21', 'scipy': '1.17.1', 'sklearn': '1.9.0', 'pandas': '3.0.3', 'numpy': '1.26.4', 'matplotlib': '3.10.9', 'seaborn': '0.13.2', 'tqdm': '4.67.3', 'joblib': '1.5.3', 'pyarrow': '24.0.0', 'psutil': '7.2.2', 'cupy': 'NOT INSTALLED (ModuleNotFoundError)', 'hdbscan': 'NOT INSTALLED (ModuleNotFoundError)'}
+2026-06-03 03:47:57,638 | INFO | GPU info: {'torch_version': '2.12.0+cu126', 'torch_cuda_version': '12.6', 'gpu_name': 'NVIDIA A30', 'gpu_count': 1}
+2026-06-03 03:48:13,796 | INFO | Discovered 16 session folders
+2026-06-03 03:48:31,635 | INFO | Validation: 16 OK, 0 excluded
+2026-06-03 03:48:59,897 | INFO | Extracting 20220117 session1 person A ...
+2026-06-03 03:50:19,512 | INFO |   -> 1433 frames | face=1.00 pose=1.00 | 79.6s
+2026-06-03 03:50:19,514 | INFO | Extracting 20220117 session1 person B ...
+2026-06-03 03:51:41,386 | INFO |   -> 1433 frames | face=1.00 pose=0.95 | 81.9s
+2026-06-03 03:51:41,389 | INFO | Extracting 20220117 session1 person C ...
+2026-06-03 03:53:05,370 | INFO |   -> 1433 frames | face=1.00 pose=1.00 | 84.0s
+2026-06-03 03:53:05,372 | INFO | Extracting 20220117 session1 person D ...
+2026-06-03 03:54:29,860 | INFO |   -> 1433 frames | face=1.00 pose=1.00 | 84.5s
+2026-06-03 03:54:29,862 | INFO | Extracting 20220117 session2 person A ...
+2026-06-03 03:56:03,590 | INFO |   -> 1607 frames | face=1.00 pose=0.97 | 93.7s
+2026-06-03 03:56:03,592 | INFO | Extracting 20220117 session2 person B ...
+2026-06-03 03:57:37,432 | INFO |   -> 1607 frames | face=1.00 pose=1.00 | 93.8s
+2026-06-03 03:57:37,434 | INFO | Extracting 20220117 session2 person C ...
+2026-06-03 03:58:54,178 | INFO |   -> 1607 frames | face=1.00 pose=1.00 | 76.7s
+2026-06-03 03:58:54,180 | INFO | Extracting 20220117 session2 person D ...
+2026-06-03 04:00:26,666 | INFO |   -> 1607 frames | face=1.00 pose=1.00 | 92.5s
+2026-06-03 04:00:26,669 | INFO | Extracting 20220117 session3 person A ...
+2026-06-03 04:01:59,756 | INFO |   -> 1656 frames | face=1.00 pose=1.00 | 93.1s
+2026-06-03 04:01:59,759 | INFO | Extracting 20220117 session3 person B ...
+2026-06-03 04:03:38,002 | INFO |   -> 1656 frames | face=1.00 pose=1.00 | 98.2s
+2026-06-03 04:03:38,004 | INFO | Extracting 20220117 session3 person C ...
+2026-06-03 04:05:16,776 | INFO |   -> 1656 frames | face=1.00 pose=1.00 | 98.7s
+2026-06-03 04:05:16,777 | INFO | Extracting 20220117 session3 person D ...
+2026-06-03 04:06:55,489 | INFO |   -> 1656 frames | face=1.00 pose=1.00 | 98.7s
+2026-06-03 04:06:55,492 | INFO | Extracting 20220117 session4 person A ...
+2026-06-03 04:08:40,248 | INFO |   -> 1756 frames | face=1.00 pose=1.00 | 104.7s
+2026-06-03 04:08:40,250 | INFO | Extracting 20220117 session4 person B ...
+2026-06-03 04:10:25,025 | INFO |   -> 1756 frames | face=1.00 pose=1.00 | 104.7s
+2026-06-03 04:10:25,027 | INFO | Extracting 20220117 session4 person C ...
+2026-06-03 04:12:10,502 | INFO |   -> 1756 frames | face=1.00 pose=1.00 | 105.5s
+2026-06-03 04:12:10,504 | INFO | Extracting 20220117 session4 person D ...
+2026-06-03 04:13:54,744 | INFO |   -> 1756 frames | face=1.00 pose=1.00 | 104.2s
+2026-06-03 04:13:54,746 | INFO | Extracting 20220117 session5 person A ...
+2026-06-03 04:15:29,698 | INFO |   -> 1590 frames | face=1.00 pose=1.00 | 94.9s
+2026-06-03 04:15:29,701 | INFO | Extracting 20220117 session5 person B ...
+2026-06-03 04:17:04,481 | INFO |   -> 1590 frames | face=1.00 pose=1.00 | 94.8s
+2026-06-03 04:17:04,483 | INFO | Extracting 20220117 session5 person C ...
+2026-06-03 04:18:39,229 | INFO |   -> 1590 frames | face=1.00 pose=1.00 | 94.7s
+2026-06-03 04:18:39,232 | INFO | Extracting 20220117 session5 person D ...
+2026-06-03 04:20:14,484 | INFO |   -> 1590 frames | face=1.00 pose=1.00 | 95.2s
+2026-06-03 04:20:14,486 | INFO | Extracting 20220117 session6 person A ...
+2026-06-03 04:21:54,683 | INFO |   -> 1700 frames | face=1.00 pose=1.00 | 100.2s
+2026-06-03 04:21:54,686 | INFO | Extracting 20220117 session6 person B ...
+2026-06-03 04:23:35,056 | INFO |   -> 1700 frames | face=1.00 pose=1.00 | 100.3s
+2026-06-03 04:23:35,059 | INFO | Extracting 20220117 session6 person C ...
+2026-06-03 04:25:14,110 | INFO |   -> 1700 frames | face=1.00 pose=1.00 | 99.0s
+2026-06-03 04:25:14,113 | INFO | Extracting 20220117 session6 person D ...
+2026-06-03 04:26:53,859 | INFO |   -> 1700 frames | face=1.00 pose=1.00 | 99.7s
+2026-06-03 04:26:53,862 | INFO | Extracting 20220225 session1 person A ...
+2026-06-03 04:28:41,351 | INFO |   -> 1820 frames | face=1.00 pose=1.00 | 107.5s
+2026-06-03 04:28:41,353 | INFO | Extracting 20220225 session1 person B ...
+2026-06-03 04:30:26,897 | INFO |   -> 1820 frames | face=1.00 pose=1.00 | 105.5s
+2026-06-03 04:30:26,899 | INFO | Extracting 20220225 session1 person C ...
+2026-06-03 04:32:13,575 | INFO |   -> 1820 frames | face=0.99 pose=1.00 | 106.7s
+2026-06-03 04:32:13,580 | INFO | Extracting 20220225 session1 person D ...
+2026-06-03 04:34:00,157 | INFO |   -> 1820 frames | face=1.00 pose=1.00 | 106.6s
+2026-06-03 04:34:00,159 | INFO | Extracting 20220225 session2 person A ...
+2026-06-03 04:36:04,911 | INFO |   -> 2134 frames | face=1.00 pose=1.00 | 124.7s
+2026-06-03 04:36:04,914 | INFO | Extracting 20220225 session2 person B ...
+2026-06-03 04:38:10,687 | INFO |   -> 2134 frames | face=0.99 pose=1.00 | 125.8s
+2026-06-03 04:38:10,689 | INFO | Extracting 20220225 session2 person C ...
+2026-06-03 04:40:17,360 | INFO |   -> 2134 frames | face=0.99 pose=1.00 | 126.7s
+2026-06-03 04:40:17,362 | INFO | Extracting 20220225 session2 person D ...
+2026-06-03 04:42:22,011 | INFO |   -> 2134 frames | face=1.00 pose=1.00 | 124.6s
+2026-06-03 04:42:22,013 | INFO | Extracting 20220227 session1 person A ...
+2026-06-03 04:45:09,705 | INFO |   -> 2871 frames | face=1.00 pose=1.00 | 167.7s
+2026-06-03 04:45:09,707 | INFO | Extracting 20220227 session1 person B ...
+2026-06-03 04:47:57,159 | INFO |   -> 2871 frames | face=1.00 pose=1.00 | 167.4s
+2026-06-03 04:47:57,160 | INFO | Extracting 20220227 session1 person C ...
+2026-06-03 04:50:44,296 | INFO |   -> 2871 frames | face=1.00 pose=1.00 | 167.1s
+2026-06-03 04:50:44,298 | INFO | Extracting 20220227 session1 person D ...
+2026-06-03 04:53:32,192 | INFO |   -> 2871 frames | face=1.00 pose=1.00 | 167.5s
+2026-06-03 04:53:32,195 | INFO | Extracting 20220227 session2 person A ...
+2026-06-03 04:56:24,843 | INFO |   -> 2968 frames | face=1.00 pose=1.00 | 172.6s
+2026-06-03 04:56:24,845 | INFO | Extracting 20220227 session2 person B ...
+2026-06-03 04:59:18,489 | INFO |   -> 2968 frames | face=1.00 pose=1.00 | 173.3s
+2026-06-03 04:59:18,495 | INFO | Extracting 20220227 session2 person C ...
+2026-06-03 05:02:13,383 | INFO |   -> 2968 frames | face=1.00 pose=1.00 | 174.8s
+2026-06-03 05:02:13,388 | INFO | Extracting 20220227 session2 person D ...
+2026-06-03 05:05:09,420 | INFO |   -> 2968 frames | face=1.00 pose=1.00 | 176.0s
+2026-06-03 05:05:09,422 | INFO | Extracting 20220227 session3 person A ...
+2026-06-03 05:07:42,703 | INFO |   -> 2623 frames | face=0.99 pose=1.00 | 153.2s
+2026-06-03 05:07:42,705 | INFO | Extracting 20220227 session3 person B ...
+2026-06-03 05:10:15,664 | INFO |   -> 2623 frames | face=1.00 pose=1.00 | 152.8s
+2026-06-03 05:10:15,668 | INFO | Extracting 20220227 session3 person C ...
+2026-06-03 05:12:49,399 | INFO |   -> 2623 frames | face=0.98 pose=1.00 | 153.7s
+2026-06-03 05:12:49,401 | INFO | Extracting 20220227 session3 person D ...
+2026-06-03 05:15:23,556 | INFO |   -> 2623 frames | face=1.00 pose=1.00 | 154.1s
+2026-06-03 05:15:23,559 | INFO | Extracting 20220227 session4 person A ...
+2026-06-03 05:18:03,570 | INFO |   -> 2752 frames | face=0.99 pose=1.00 | 159.7s
+2026-06-03 05:18:03,573 | INFO | Extracting 20220227 session4 person B ...
+2026-06-03 05:20:42,698 | INFO |   -> 2752 frames | face=1.00 pose=1.00 | 159.1s
+2026-06-03 05:20:42,700 | INFO | Extracting 20220227 session4 person C ...
+2026-06-03 05:23:24,042 | INFO |   -> 2752 frames | face=1.00 pose=1.00 | 161.3s
+2026-06-03 05:23:24,045 | INFO | Extracting 20220227 session4 person D ...
+2026-06-03 05:26:01,379 | INFO |   -> 2752 frames | face=0.99 pose=1.00 | 157.3s
+2026-06-03 05:26:01,381 | INFO | Extracting 20251125 session1 person A ...
+2026-06-03 05:28:30,715 | INFO |   -> 2127 frames | face=1.00 pose=1.00 | 149.3s
+2026-06-03 05:28:30,717 | INFO | Extracting 20251125 session1 person B ...
+2026-06-03 05:31:05,480 | INFO |   -> 2127 frames | face=0.99 pose=1.00 | 154.7s
+2026-06-03 05:31:05,483 | INFO | Extracting 20251125 session1 person C ...
+2026-06-03 05:33:43,635 | INFO |   -> 2127 frames | face=1.00 pose=1.00 | 158.1s
+2026-06-03 05:33:43,637 | INFO | Extracting 20251125 session1 person D ...
+2026-06-03 05:36:15,561 | INFO |   -> 2127 frames | face=1.00 pose=1.00 | 151.8s
+2026-06-03 05:36:15,563 | INFO | Extracting 20251125 session2 person A ...
+2026-06-03 05:39:24,472 | INFO |   -> 2621 frames | face=1.00 pose=1.00 | 188.8s
+2026-06-03 05:39:24,474 | INFO | Extracting 20251125 session2 person B ...
+2026-06-03 05:42:38,736 | INFO |   -> 2621 frames | face=1.00 pose=1.00 | 194.2s
+2026-06-03 05:42:38,738 | INFO | Extracting 20251125 session2 person C ...
+2026-06-03 05:45:49,501 | INFO |   -> 2621 frames | face=1.00 pose=1.00 | 190.4s
+2026-06-03 05:45:49,504 | INFO | Extracting 20251125 session2 person D ...
+2026-06-03 05:48:55,747 | INFO |   -> 2621 frames | face=1.00 pose=1.00 | 186.1s
+2026-06-03 05:48:55,752 | INFO | Extracting 20251125 session3 person A ...
+2026-06-03 05:52:02,461 | INFO |   -> 2592 frames | face=1.00 pose=1.00 | 186.6s
+2026-06-03 05:52:02,463 | INFO | Extracting 20251125 session3 person B ...
+2026-06-03 05:55:05,215 | INFO |   -> 2592 frames | face=1.00 pose=0.95 | 182.7s
+2026-06-03 05:55:05,216 | INFO | Extracting 20251125 session3 person C ...
+2026-06-03 05:58:13,737 | INFO |   -> 2592 frames | face=1.00 pose=0.49 | 188.4s
+2026-06-03 05:58:13,738 | INFO | Extracting 20251125 session3 person D ...
+2026-06-03 06:01:21,486 | INFO |   -> 2592 frames | face=1.00 pose=1.00 | 187.3s
+2026-06-03 06:01:21,486 | INFO | Extracting 20251125 session4 person A ...
+2026-06-03 06:04:29,894 | INFO |   -> 2597 frames | face=1.00 pose=1.00 | 188.3s
+2026-06-03 06:04:29,894 | INFO | Extracting 20251125 session4 person B ...
+2026-06-03 06:07:39,885 | INFO |   -> 2597 frames | face=1.00 pose=0.10 | 189.9s
+2026-06-03 06:07:39,887 | INFO | Extracting 20251125 session4 person C ...
+2026-06-03 06:10:43,748 | INFO |   -> 2597 frames | face=1.00 pose=1.00 | 183.8s
+2026-06-03 06:10:43,750 | INFO | Extracting 20251125 session4 person D ...
+2026-06-03 06:13:49,439 | INFO |   -> 2597 frames | face=1.00 pose=1.00 | 185.6s
+2026-06-03 09:47:39,397 | INFO | Saved l3_feature_table.csv with 1287 rows
+2026-06-03 09:48:11,387 | INFO | QC: total=1287 valid=1274 excluded=13
+2026-06-03 09:48:24,309 | INFO | Saved z-table with columns ['z_forward_ratio', 'z_down_ratio', 'z_side_ratio', 'z_head_motion_mean', 'z_head_motion_std', 'z_nod_count_per_min', 'z_shake_count_per_min', 'z_smile_ratio', 'z_expression_change_mean', 'z_body_motion_mean', 'z_stillness_ratio']
+2026-06-03 09:48:32,205 | INFO | Clustering input: 1274 rows x 11 features
+2026-06-03 09:48:35,403 | INFO | K=2 BIC=31434.2 AIC=31202.4 sil=0.236 min_ratio=0.419
+2026-06-03 09:48:36,248 | INFO | K=3 BIC=30103.0 AIC=29752.8 sil=0.171 min_ratio=0.219
+2026-06-03 09:48:37,171 | INFO | K=4 BIC=29016.4 AIC=28547.8 sil=0.122 min_ratio=0.173
+2026-06-03 09:48:38,437 | INFO | K=5 BIC=24966.3 AIC=24379.2 sil=-0.003 min_ratio=0.110
+2026-06-03 09:48:39,404 | INFO | K=6 BIC=24531.8 AIC=23826.3 sil=0.000 min_ratio=0.071
+2026-06-03 09:48:40,482 | INFO | K=7 BIC=24321.1 AIC=23497.2 sil=0.023 min_ratio=0.044
+2026-06-03 09:48:41,474 | INFO | K=8 BIC=24112.7 AIC=23170.3 sil=-0.080 min_ratio=0.053
+2026-06-03 09:49:21,990 | INFO | Stability K=2 mean_ARI=0.964
+2026-06-03 09:49:23,815 | INFO | Stability K=3 mean_ARI=0.781
+2026-06-03 09:49:25,959 | INFO | Stability K=4 mean_ARI=0.713
+2026-06-03 09:49:28,608 | INFO | Stability K=5 mean_ARI=0.657
+2026-06-03 09:49:31,646 | INFO | Stability K=6 mean_ARI=0.556
+2026-06-03 09:49:34,838 | INFO | Stability K=7 mean_ARI=0.469
+2026-06-03 09:49:38,213 | INFO | Stability K=8 mean_ARI=0.437
+2026-06-03 09:53:00,894 | INFO | Fitted & saved final GMM (K=5)
+2026-06-03 09:53:00,903 | INFO | Assigned clusters. sizes={'C1': 504, 'C2': 240, 'C4': 232, 'C5': 158, 'C3': 140}
+2026-06-03 09:53:36,754 | INFO | Saved cluster summaries & 25 representatives
+2026-06-03 09:54:05,681 | INFO | Saved l3_mapping.csv (1287 rows) & l3_mapping_wide.csv (429 rows)
+2026-06-03 09:55:38,793 | INFO | Saved l3_config.json
+2026-06-03 10:18:53,672 | INFO | Loaded existing GMM (K=5). Set FORCE_REFIT_GMM=True to refit.
+2026-06-03 10:18:53,697 | INFO | Assigned clusters. sizes={'C1': 504, 'C2': 240, 'C4': 232, 'C5': 158, 'C3': 140}
+2026-06-03 10:19:05,260 | INFO | Saved cluster summaries & 25 representatives
+2026-06-03 10:19:17,897 | INFO | Saved l3_mapping.csv (1287 rows) & l3_mapping_wide.csv (429 rows)
+2026-06-03 10:20:16,785 | INFO | Saved l3_config.json
+2026-06-03 10:39:39,009 | INFO | Fitted & saved final GMM (K=4)
+2026-06-03 10:39:39,016 | INFO | Assigned clusters. sizes={'C1': 493, 'C3': 283, 'C4': 278, 'C2': 220}
+2026-06-03 10:39:50,710 | INFO | Saved cluster summaries & 20 representatives
+2026-06-03 10:40:09,572 | INFO | Saved l3_mapping.csv (1287 rows) & l3_mapping_wide.csv (429 rows)
+2026-06-03 20:08:08,622 | INFO | ============================================================
+2026-06-03 20:08:08,622 | INFO | L3 run started. DEBUG=False OUTPUT_ROOT=d:\labv2\L3\outputs_l3
+2026-06-03 20:08:08,622 | INFO | Library versions: {'torch': '2.12.0+cu126', 'cv2': '4.11.0', 'mediapipe': '0.10.21', 'scipy': '1.17.1', 'sklearn': '1.9.0', 'pandas': '3.0.3', 'numpy': '1.26.4', 'matplotlib': '3.10.9', 'seaborn': '0.13.2', 'tqdm': '4.67.3', 'joblib': '1.5.3', 'pyarrow': '24.0.0', 'psutil': '7.2.2', 'cupy': 'NOT INSTALLED (ModuleNotFoundError)', 'hdbscan': 'NOT INSTALLED (ModuleNotFoundError)'}
+2026-06-03 20:08:08,622 | INFO | GPU info: {'torch_version': '2.12.0+cu126', 'torch_cuda_version': '12.6', 'gpu_name': 'NVIDIA A30', 'gpu_count': 1}
+2026-06-03 20:08:08,655 | INFO | Discovered 16 session folders
+2026-06-03 20:08:08,854 | INFO | Validation: 16 OK, 0 excluded
+2026-06-03 20:08:08,911 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_A.parquet
+2026-06-03 20:08:08,963 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_B.parquet
+2026-06-03 20:08:08,963 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_C.parquet
+2026-06-03 20:08:08,971 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_D.parquet
+2026-06-03 20:08:08,980 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_A.parquet
+2026-06-03 20:08:08,981 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_B.parquet
+2026-06-03 20:08:08,989 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_C.parquet
+2026-06-03 20:08:08,997 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_D.parquet
+2026-06-03 20:08:08,997 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_A.parquet
+2026-06-03 20:08:09,005 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_B.parquet
+2026-06-03 20:08:09,014 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_C.parquet
+2026-06-03 20:08:09,024 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_D.parquet
+2026-06-03 20:08:09,024 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_A.parquet
+2026-06-03 20:08:09,032 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_B.parquet
+2026-06-03 20:08:09,032 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_C.parquet
+2026-06-03 20:08:09,040 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_D.parquet
+2026-06-03 20:08:09,040 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_A.parquet
+2026-06-03 20:08:09,048 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_B.parquet
+2026-06-03 20:08:09,048 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_C.parquet
+2026-06-03 20:08:09,060 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_D.parquet
+2026-06-03 20:08:09,062 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_A.parquet
+2026-06-03 20:08:09,062 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_B.parquet
+2026-06-03 20:08:09,079 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_C.parquet
+2026-06-03 20:08:09,079 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_D.parquet
+2026-06-03 20:08:09,087 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_A.parquet
+2026-06-03 20:08:09,087 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_B.parquet
+2026-06-03 20:08:09,095 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_C.parquet
+2026-06-03 20:08:09,095 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_D.parquet
+2026-06-03 20:08:09,104 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_A.parquet
+2026-06-03 20:08:09,104 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_B.parquet
+2026-06-03 20:08:09,112 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_C.parquet
+2026-06-03 20:08:09,112 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_D.parquet
+2026-06-03 20:08:09,120 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_A.parquet
+2026-06-03 20:08:09,120 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_B.parquet
+2026-06-03 20:08:09,129 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_C.parquet
+2026-06-03 20:08:09,129 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_D.parquet
+2026-06-03 20:08:09,138 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_A.parquet
+2026-06-03 20:08:09,138 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_B.parquet
+2026-06-03 20:08:09,146 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_C.parquet
+2026-06-03 20:08:09,146 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_D.parquet
+2026-06-03 20:08:09,154 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_A.parquet
+2026-06-03 20:08:09,154 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_B.parquet
+2026-06-03 20:08:09,162 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_C.parquet
+2026-06-03 20:08:09,162 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_D.parquet
+2026-06-03 20:08:09,170 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_A.parquet
+2026-06-03 20:08:09,170 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_B.parquet
+2026-06-03 20:08:09,179 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_C.parquet
+2026-06-03 20:08:09,179 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_D.parquet
+2026-06-03 20:08:09,188 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_A.parquet
+2026-06-03 20:08:09,188 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_B.parquet
+2026-06-03 20:08:09,196 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_C.parquet
+2026-06-03 20:08:09,196 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_D.parquet
+2026-06-03 20:08:09,203 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_A.parquet
+2026-06-03 20:08:09,203 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_B.parquet
+2026-06-03 20:08:09,212 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_C.parquet
+2026-06-03 20:08:09,212 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_D.parquet
+2026-06-03 20:08:09,220 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_A.parquet
+2026-06-03 20:08:09,220 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_B.parquet
+2026-06-03 20:08:09,229 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_C.parquet
+2026-06-03 20:08:09,229 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_D.parquet
+2026-06-03 20:08:09,237 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_A.parquet
+2026-06-03 20:08:09,237 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_B.parquet
+2026-06-03 20:08:09,246 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_C.parquet
+2026-06-03 20:08:09,246 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_D.parquet
+2026-06-03 20:08:09,421 | WARNING | Existing l3_feature_table.csv lacks new columns ['pw_forward_ratio', 'pw_down_ratio', 'pw_side_ratio', 'pw_head_motion_mean', 'pw_nod_detected', 'pw_shake_detected', 'pw_smile_ratio', 'pw_body_motion_mean', 'ctr_head_motion_mean', 'ctr_body_motion_mean', 'ctr_smile_ratio', 'ctr_forward_ratio', 'pw_onset_ratio', 'pw_reactivity_score'] -> forcing re-aggregation.
+2026-06-03 20:09:01,949 | INFO | Saved l3_feature_table.csv with 1287 rows
+2026-06-03 20:09:02,829 | INFO | QC: total=1287 valid=1274 excluded=13
+2026-06-03 20:09:02,920 | WARNING | Existing z-table lacks new z_ columns -> re-standardizing.
+2026-06-03 20:09:03,850 | INFO | Saved z-table with columns ['z_forward_ratio', 'z_down_ratio', 'z_side_ratio', 'z_head_motion_mean', 'z_head_motion_std', 'z_nod_count_per_min', 'z_shake_count_per_min', 'z_smile_ratio', 'z_expression_change_mean', 'z_body_motion_mean', 'z_stillness_ratio', 'z_pw_forward_ratio', 'z_pw_down_ratio', 'z_pw_side_ratio', 'z_pw_head_motion_mean', 'z_pw_nod_detected', 'z_pw_shake_detected', 'z_pw_smile_ratio', 'z_pw_body_motion_mean', 'z_ctr_head_motion_mean', 'z_ctr_body_motion_mean', 'z_ctr_smile_ratio', 'z_ctr_forward_ratio']
+2026-06-03 20:09:04,048 | INFO | Clustering input: 1274 rows x 23 features
+2026-06-03 20:09:06,251 | INFO | K=2 BIC=62370.7 AIC=61891.8 sil=0.202 min_ratio=0.445
+2026-06-03 20:09:06,951 | INFO | K=3 BIC=57380.8 AIC=56659.8 sil=0.103 min_ratio=0.107
+2026-06-03 20:09:07,712 | INFO | K=4 BIC=41785.5 AIC=40822.4 sil=-0.054 min_ratio=0.096
+2026-06-03 20:09:08,518 | INFO | K=5 BIC=40608.3 AIC=39403.2 sil=-0.109 min_ratio=0.061
+2026-06-03 20:09:09,737 | INFO | K=6 BIC=39823.2 AIC=38376.1 sil=-0.105 min_ratio=0.063
+2026-06-03 20:09:10,910 | INFO | K=7 BIC=39173.7 AIC=37484.5 sil=-0.089 min_ratio=0.037
+2026-06-03 20:09:11,996 | INFO | K=8 BIC=38691.4 AIC=36760.2 sil=-0.096 min_ratio=0.027
+2026-06-03 20:09:14,970 | INFO | Stability K=2 mean_ARI=0.938
+2026-06-03 20:09:17,114 | INFO | Stability K=3 mean_ARI=0.937
+2026-06-03 20:09:19,582 | INFO | Stability K=4 mean_ARI=0.597
+2026-06-03 20:09:22,662 | INFO | Stability K=5 mean_ARI=0.612
+2026-06-03 20:09:26,084 | INFO | Stability K=6 mean_ARI=0.756
+2026-06-03 20:09:29,713 | INFO | Stability K=7 mean_ARI=0.670
+2026-06-03 20:09:33,283 | INFO | Stability K=8 mean_ARI=0.558
+2026-06-03 20:09:33,308 | WARNING | Loaded GMM was trained on 11 features but input now has 23 (feature set changed) -> refitting.
+2026-06-03 20:09:34,037 | INFO | Fitted & saved final GMM (K=5)
+2026-06-03 20:09:34,050 | INFO | Assigned clusters. sizes={'C4': 642, 'C5': 225, 'C3': 207, 'C2': 122, 'C1': 78}
+2026-06-03 20:09:34,731 | INFO | Saved cluster summaries & 25 representatives
+2026-06-03 20:09:36,078 | INFO | Saved l3_mapping.csv (1287 rows) & l3_mapping_wide.csv (429 rows)
+2026-06-03 20:09:38,170 | INFO | Saved l3_config.json
+2026-06-03 20:50:23,185 | INFO | ============================================================
+2026-06-03 20:50:23,187 | INFO | L3 run started. DEBUG=False OUTPUT_ROOT=D:\labv2\L3\outputs_l3
+2026-06-03 20:50:23,187 | INFO | Library versions: {'torch': '2.12.0+cu126', 'cv2': '4.11.0', 'mediapipe': '0.10.21', 'scipy': '1.17.1', 'sklearn': '1.9.0', 'pandas': '3.0.3', 'numpy': '1.26.4', 'matplotlib': '3.10.9', 'seaborn': '0.13.2', 'tqdm': '4.67.3', 'joblib': '1.5.3', 'pyarrow': '24.0.0', 'psutil': '7.2.2', 'cupy': 'NOT INSTALLED (ModuleNotFoundError)', 'hdbscan': 'NOT INSTALLED (ModuleNotFoundError)'}
+2026-06-03 20:50:23,188 | INFO | GPU info: {'torch_version': '2.12.0+cu126', 'torch_cuda_version': '12.6', 'gpu_name': 'NVIDIA A30', 'gpu_count': 1}
+2026-06-03 20:50:23,218 | INFO | Discovered 16 session folders
+2026-06-03 20:50:23,360 | INFO | Validation: 16 OK, 0 excluded
+2026-06-03 20:50:23,431 | INFO | Extracting 20220117 session1 person A ...
+2026-06-03 20:51:46,908 | INFO |   -> 1433 frames | face=1.00 pose=1.00 | 83.5s
+2026-06-03 20:51:46,912 | INFO | Extracting 20220117 session1 person B ...
+2026-06-03 20:53:12,124 | INFO |   -> 1433 frames | face=1.00 pose=0.95 | 85.2s
+2026-06-03 20:53:12,130 | INFO | Extracting 20220117 session1 person C ...
+2026-06-03 20:54:37,725 | INFO |   -> 1433 frames | face=1.00 pose=1.00 | 85.6s
+2026-06-03 20:54:37,736 | INFO | Extracting 20220117 session1 person D ...
+2026-06-03 20:55:59,980 | INFO |   -> 1433 frames | face=1.00 pose=1.00 | 82.2s
+2026-06-03 20:55:59,980 | INFO | Extracting 20220117 session2 person A ...
+2026-06-03 20:57:36,608 | INFO |   -> 1607 frames | face=1.00 pose=0.97 | 96.6s
+2026-06-03 20:57:36,614 | INFO | Extracting 20220117 session2 person B ...
+2026-06-03 20:59:14,822 | INFO |   -> 1607 frames | face=1.00 pose=1.00 | 98.2s
+2026-06-03 20:59:14,822 | INFO | Extracting 20220117 session2 person C ...
+2026-06-03 21:00:52,867 | INFO |   -> 1607 frames | face=1.00 pose=1.00 | 98.0s
+2026-06-03 21:00:52,867 | INFO | Extracting 20220117 session2 person D ...
+2026-06-03 21:02:30,771 | INFO |   -> 1607 frames | face=1.00 pose=1.00 | 97.8s
+2026-06-03 21:02:30,782 | INFO | Extracting 20220117 session3 person A ...
+2026-06-03 21:04:10,434 | INFO |   -> 1656 frames | face=1.00 pose=1.00 | 99.6s
+2026-06-03 21:04:10,443 | INFO | Extracting 20220117 session3 person B ...
+2026-06-03 21:05:50,654 | INFO |   -> 1656 frames | face=1.00 pose=1.00 | 100.2s
+2026-06-03 21:05:50,662 | INFO | Extracting 20220117 session3 person C ...
+2026-06-03 21:07:30,472 | INFO |   -> 1656 frames | face=1.00 pose=1.00 | 99.8s
+2026-06-03 21:07:30,472 | INFO | Extracting 20220117 session3 person D ...
+2026-06-03 21:09:10,179 | INFO |   -> 1656 frames | face=1.00 pose=1.00 | 99.7s
+2026-06-03 21:09:10,179 | INFO | Extracting 20220117 session4 person A ...
+2026-06-03 21:10:56,400 | INFO |   -> 1756 frames | face=1.00 pose=1.00 | 106.2s
+2026-06-03 21:10:56,400 | INFO | Extracting 20220117 session4 person B ...
+2026-06-03 21:12:41,484 | INFO |   -> 1756 frames | face=1.00 pose=1.00 | 105.0s
+2026-06-03 21:12:41,494 | INFO | Extracting 20220117 session4 person C ...
+2026-06-03 21:14:27,718 | INFO |   -> 1756 frames | face=1.00 pose=1.00 | 106.2s
+2026-06-03 21:14:27,718 | INFO | Extracting 20220117 session4 person D ...
+2026-06-03 21:16:10,650 | INFO |   -> 1756 frames | face=1.00 pose=1.00 | 102.8s
+2026-06-03 21:16:10,650 | INFO | Extracting 20220117 session5 person A ...
+2026-06-03 21:17:47,035 | INFO |   -> 1590 frames | face=1.00 pose=1.00 | 96.3s
+2026-06-03 21:17:47,035 | INFO | Extracting 20220117 session5 person B ...
+2026-06-03 21:19:23,137 | INFO |   -> 1590 frames | face=1.00 pose=1.00 | 96.0s
+2026-06-03 21:19:23,145 | INFO | Extracting 20220117 session5 person C ...
+2026-06-03 21:20:59,096 | INFO |   -> 1590 frames | face=1.00 pose=1.00 | 95.9s
+2026-06-03 21:20:59,104 | INFO | Extracting 20220117 session5 person D ...
+2026-06-03 21:22:34,684 | INFO |   -> 1590 frames | face=1.00 pose=1.00 | 95.5s
+2026-06-03 21:22:34,695 | INFO | Extracting 20220117 session6 person A ...
+2026-06-03 21:24:18,539 | INFO |   -> 1700 frames | face=1.00 pose=1.00 | 103.8s
+2026-06-03 21:24:18,539 | INFO | Extracting 20220117 session6 person B ...
+2026-06-03 21:26:00,578 | INFO |   -> 1700 frames | face=1.00 pose=1.00 | 102.0s
+2026-06-03 21:26:00,578 | INFO | Extracting 20220117 session6 person C ...
+2026-06-03 21:27:40,626 | INFO |   -> 1700 frames | face=1.00 pose=1.00 | 100.0s
+2026-06-03 21:27:40,635 | INFO | Extracting 20220117 session6 person D ...
+2026-06-03 21:29:20,776 | INFO |   -> 1700 frames | face=1.00 pose=1.00 | 100.1s
+2026-06-03 21:29:20,784 | INFO | Extracting 20220225 session1 person A ...
+2026-06-03 21:31:05,166 | INFO |   -> 1820 frames | face=1.00 pose=1.00 | 104.3s
+2026-06-03 21:31:05,174 | INFO | Extracting 20220225 session1 person B ...
+2026-06-03 21:32:53,718 | INFO |   -> 1820 frames | face=1.00 pose=1.00 | 108.5s
+2026-06-03 21:32:53,718 | INFO | Extracting 20220225 session1 person C ...
+2026-06-03 21:34:38,102 | INFO |   -> 1820 frames | face=0.99 pose=1.00 | 104.3s
+2026-06-03 21:34:38,102 | INFO | Extracting 20220225 session1 person D ...
+2026-06-03 21:36:17,756 | INFO |   -> 1820 frames | face=1.00 pose=1.00 | 99.6s
+2026-06-03 21:36:17,756 | INFO | Extracting 20220225 session2 person A ...
+2026-06-03 21:38:15,889 | INFO |   -> 2134 frames | face=1.00 pose=1.00 | 118.1s
+2026-06-03 21:38:15,889 | INFO | Extracting 20220225 session2 person B ...
+2026-06-03 21:40:21,157 | INFO |   -> 2134 frames | face=0.99 pose=1.00 | 125.2s
+2026-06-03 21:40:21,165 | INFO | Extracting 20220225 session2 person C ...
+2026-06-03 21:42:26,856 | INFO |   -> 2134 frames | face=0.99 pose=1.00 | 125.7s
+2026-06-03 21:42:26,859 | INFO | Extracting 20220225 session2 person D ...
+2026-06-03 21:44:26,973 | INFO |   -> 2134 frames | face=1.00 pose=1.00 | 120.1s
+2026-06-03 21:44:26,977 | INFO | Extracting 20220227 session1 person A ...
+2026-06-03 21:47:18,519 | INFO |   -> 2871 frames | face=1.00 pose=1.00 | 171.5s
+2026-06-03 21:47:18,527 | INFO | Extracting 20220227 session1 person B ...
+2026-06-03 21:50:07,584 | INFO |   -> 2871 frames | face=1.00 pose=1.00 | 169.0s
+2026-06-03 21:50:07,592 | INFO | Extracting 20220227 session1 person C ...
+2026-06-03 21:52:57,416 | INFO |   -> 2871 frames | face=1.00 pose=1.00 | 169.8s
+2026-06-03 21:52:57,425 | INFO | Extracting 20220227 session1 person D ...
+2026-06-03 21:55:46,759 | INFO |   -> 2871 frames | face=1.00 pose=1.00 | 169.3s
+2026-06-03 21:55:46,759 | INFO | Extracting 20220227 session2 person A ...
+2026-06-03 21:58:44,263 | INFO |   -> 2968 frames | face=1.00 pose=1.00 | 177.4s
+2026-06-03 21:58:44,264 | INFO | Extracting 20220227 session2 person B ...
+2026-06-03 22:01:43,193 | INFO |   -> 2968 frames | face=1.00 pose=1.00 | 178.8s
+2026-06-03 22:01:43,193 | INFO | Extracting 20220227 session2 person C ...
+2026-06-03 22:04:40,127 | INFO |   -> 2968 frames | face=1.00 pose=1.00 | 176.9s
+2026-06-03 22:04:40,127 | INFO | Extracting 20220227 session2 person D ...
+2026-06-03 22:07:37,086 | INFO |   -> 2968 frames | face=1.00 pose=1.00 | 176.9s
+2026-06-03 22:07:37,086 | INFO | Extracting 20220227 session3 person A ...
+2026-06-03 22:10:13,725 | INFO |   -> 2623 frames | face=0.99 pose=1.00 | 156.6s
+2026-06-03 22:10:13,731 | INFO | Extracting 20220227 session3 person B ...
+2026-06-03 22:12:48,945 | INFO |   -> 2623 frames | face=1.00 pose=1.00 | 155.2s
+2026-06-03 22:12:48,953 | INFO | Extracting 20220227 session3 person C ...
+2026-06-03 22:15:24,163 | INFO |   -> 2623 frames | face=0.98 pose=1.00 | 155.2s
+2026-06-03 22:15:24,172 | INFO | Extracting 20220227 session3 person D ...
+2026-06-03 22:18:00,868 | INFO |   -> 2623 frames | face=1.00 pose=1.00 | 156.7s
+2026-06-03 22:18:00,876 | INFO | Extracting 20220227 session4 person A ...
+2026-06-03 22:20:44,548 | INFO |   -> 2752 frames | face=0.99 pose=1.00 | 163.6s
+2026-06-03 22:20:44,556 | INFO | Extracting 20220227 session4 person B ...
+2026-06-03 22:23:23,505 | INFO |   -> 2752 frames | face=1.00 pose=1.00 | 158.9s
+2026-06-03 22:23:23,505 | INFO | Extracting 20220227 session4 person C ...
+2026-06-03 22:26:06,371 | INFO |   -> 2752 frames | face=1.00 pose=1.00 | 162.8s
+2026-06-03 22:26:06,371 | INFO | Extracting 20220227 session4 person D ...
+2026-06-03 22:28:20,344 | INFO |   -> 2752 frames | face=0.99 pose=1.00 | 133.9s
+2026-06-03 22:28:20,344 | INFO | Extracting 20251125 session1 person A ...
+2026-06-03 22:30:52,955 | INFO |   -> 2127 frames | face=1.00 pose=1.00 | 152.6s
+2026-06-03 22:30:52,955 | INFO | Extracting 20251125 session1 person B ...
+2026-06-03 22:33:29,961 | INFO |   -> 2127 frames | face=0.99 pose=1.00 | 156.9s
+2026-06-03 22:33:29,969 | INFO | Extracting 20251125 session1 person C ...
+2026-06-03 22:36:07,806 | INFO |   -> 2127 frames | face=1.00 pose=1.00 | 157.8s
+2026-06-03 22:36:07,812 | INFO | Extracting 20251125 session1 person D ...
+2026-06-03 22:38:41,250 | INFO |   -> 2127 frames | face=1.00 pose=1.00 | 153.4s
+2026-06-03 22:38:41,252 | INFO | Extracting 20251125 session2 person A ...
+2026-06-03 22:41:50,847 | INFO |   -> 2621 frames | face=1.00 pose=1.00 | 189.6s
+2026-06-03 22:41:50,847 | INFO | Extracting 20251125 session2 person B ...
+2026-06-03 22:45:06,448 | INFO |   -> 2621 frames | face=1.00 pose=1.00 | 195.5s
+2026-06-03 22:45:06,448 | INFO | Extracting 20251125 session2 person C ...
+2026-06-03 22:48:12,077 | INFO |   -> 2621 frames | face=1.00 pose=1.00 | 185.6s
+2026-06-03 22:48:12,085 | INFO | Extracting 20251125 session2 person D ...
+2026-06-03 22:51:23,422 | INFO |   -> 2621 frames | face=1.00 pose=1.00 | 191.3s
+2026-06-03 22:51:23,422 | INFO | Extracting 20251125 session3 person A ...
+2026-06-03 22:54:40,498 | INFO |   -> 2592 frames | face=1.00 pose=1.00 | 197.0s
+2026-06-03 22:54:40,506 | INFO | Extracting 20251125 session3 person B ...
+2026-06-03 22:57:51,042 | INFO |   -> 2592 frames | face=1.00 pose=0.95 | 190.5s
+2026-06-03 22:57:51,045 | INFO | Extracting 20251125 session3 person C ...
+2026-06-03 23:01:07,880 | INFO |   -> 2592 frames | face=1.00 pose=0.49 | 196.8s
+2026-06-03 23:01:07,880 | INFO | Extracting 20251125 session3 person D ...
+2026-06-03 23:04:22,848 | INFO |   -> 2592 frames | face=1.00 pose=1.00 | 194.9s
+2026-06-03 23:04:22,865 | INFO | Extracting 20251125 session4 person A ...
+2026-06-03 23:07:40,759 | INFO |   -> 2597 frames | face=1.00 pose=1.00 | 197.8s
+2026-06-03 23:07:40,759 | INFO | Extracting 20251125 session4 person B ...
+2026-06-03 23:10:56,447 | INFO |   -> 2597 frames | face=1.00 pose=0.10 | 195.6s
+2026-06-03 23:10:56,455 | INFO | Extracting 20251125 session4 person C ...
+2026-06-03 23:14:02,205 | INFO |   -> 2597 frames | face=1.00 pose=1.00 | 185.7s
+2026-06-03 23:14:02,205 | INFO | Extracting 20251125 session4 person D ...
+2026-06-03 23:17:16,184 | INFO |   -> 2597 frames | face=1.00 pose=1.00 | 193.9s
+2026-06-03 23:17:18,720 | WARNING | Existing l3_feature_table.csv lacks new columns ['frown_ratio', 'lip_press_ratio', 'lean_back_ratio', 'pw_frown_ratio', 'pw_lip_press_ratio', 'pw_lean_back_ratio', 'ctr_frown_ratio', 'ctr_lip_press_ratio', 'ctr_lean_back_ratio'] -> forcing re-aggregation.
+2026-06-03 23:18:14,167 | INFO | Saved l3_feature_table.csv with 1287 rows
+2026-06-03 23:18:15,145 | INFO | QC: total=1287 valid=1274 excluded=13
+2026-06-03 23:18:15,252 | WARNING | Existing z-table lacks new z_ columns -> re-standardizing.
+2026-06-03 23:18:16,510 | INFO | Saved z-table with columns ['z_forward_ratio', 'z_down_ratio', 'z_side_ratio', 'z_head_motion_mean', 'z_head_motion_std', 'z_nod_count_per_min', 'z_shake_count_per_min', 'z_smile_ratio', 'z_expression_change_mean', 'z_body_motion_mean', 'z_stillness_ratio', 'z_frown_ratio', 'z_lip_press_ratio', 'z_lean_back_ratio', 'z_pw_forward_ratio', 'z_pw_down_ratio', 'z_pw_side_ratio', 'z_pw_head_motion_mean', 'z_pw_nod_detected', 'z_pw_shake_detected', 'z_pw_smile_ratio', 'z_pw_body_motion_mean', 'z_pw_frown_ratio', 'z_pw_lip_press_ratio', 'z_pw_lean_back_ratio', 'z_ctr_head_motion_mean', 'z_ctr_body_motion_mean', 'z_ctr_smile_ratio', 'z_ctr_forward_ratio', 'z_ctr_frown_ratio', 'z_ctr_lip_press_ratio', 'z_ctr_lean_back_ratio']
+2026-06-03 23:18:16,808 | INFO | Clustering input: 1274 rows x 32 features
+2026-06-03 23:18:19,166 | INFO | K=2 BIC=83762.4 AIC=83098.1 sil=0.217 min_ratio=0.319
+2026-06-03 23:18:19,822 | INFO | K=3 BIC=75087.1 AIC=74088.1 sil=0.063 min_ratio=0.157
+2026-06-03 23:18:20,526 | INFO | K=4 BIC=59868.5 AIC=58534.7 sil=-0.023 min_ratio=0.116
+2026-06-03 23:18:21,542 | INFO | K=5 BIC=48813.0 AIC=47144.4 sil=-0.067 min_ratio=0.093
+2026-06-03 23:18:22,563 | INFO | K=6 BIC=42234.7 AIC=40231.4 sil=-0.091 min_ratio=0.071
+2026-06-03 23:18:23,681 | INFO | K=7 BIC=41179.6 AIC=38841.6 sil=-0.096 min_ratio=0.059
+2026-06-03 23:18:25,082 | INFO | K=8 BIC=37318.5 AIC=34645.7 sil=-0.118 min_ratio=0.045
+2026-06-03 23:18:28,277 | INFO | Stability K=2 mean_ARI=0.851
+2026-06-03 23:18:30,718 | INFO | Stability K=3 mean_ARI=0.784
+2026-06-03 23:18:33,478 | INFO | Stability K=4 mean_ARI=0.594
+2026-06-03 23:18:36,838 | INFO | Stability K=5 mean_ARI=0.636
+2026-06-03 23:18:40,167 | INFO | Stability K=6 mean_ARI=0.689
+2026-06-03 23:18:43,869 | INFO | Stability K=7 mean_ARI=0.603
+2026-06-03 23:18:48,248 | INFO | Stability K=8 mean_ARI=0.539
+2026-06-03 23:18:48,267 | WARNING | Loaded GMM was trained on 23 features but input now has 32 (feature set changed) -> refitting.
+2026-06-03 23:18:49,182 | INFO | Fitted & saved final GMM (K=5)
+2026-06-03 23:18:49,197 | INFO | Assigned clusters. sizes={'C5': 476, 'C4': 322, 'C1': 233, 'C2': 125, 'C3': 118}
+2026-06-03 23:18:50,049 | INFO | Saved cluster summaries & 25 representatives
+2026-06-03 23:18:51,259 | INFO | Saved l3_mapping.csv (1287 rows) & l3_mapping_wide.csv (429 rows)
+2026-06-03 23:18:53,249 | INFO | Saved l3_config.json
+2026-06-04 00:28:00,791 | INFO | ============================================================
+2026-06-04 00:28:00,793 | INFO | L3 run started. DEBUG=False OUTPUT_ROOT=D:\labv2\L3\outputs_l3
+2026-06-04 00:28:00,793 | INFO | Library versions: {'torch': '2.12.0+cu126', 'cv2': '4.11.0', 'mediapipe': '0.10.21', 'scipy': '1.17.1', 'sklearn': '1.9.0', 'pandas': '3.0.3', 'numpy': '1.26.4', 'matplotlib': '3.10.9', 'seaborn': '0.13.2', 'tqdm': '4.67.3', 'joblib': '1.5.3', 'pyarrow': '24.0.0', 'psutil': '7.2.2', 'cupy': 'NOT INSTALLED (ModuleNotFoundError)', 'hdbscan': 'NOT INSTALLED (ModuleNotFoundError)'}
+2026-06-04 00:28:00,794 | INFO | GPU info: {'torch_version': '2.12.0+cu126', 'torch_cuda_version': '12.6', 'gpu_name': 'NVIDIA A30', 'gpu_count': 1}
+2026-06-04 00:28:00,838 | INFO | Discovered 16 session folders
+2026-06-04 00:28:00,986 | INFO | Validation: 16 OK, 0 excluded
+2026-06-04 00:28:01,065 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_A.parquet
+2026-06-04 00:28:01,100 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_B.parquet
+2026-06-04 00:28:01,109 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_C.parquet
+2026-06-04 00:28:01,118 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_D.parquet
+2026-06-04 00:28:01,128 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_A.parquet
+2026-06-04 00:28:01,128 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_B.parquet
+2026-06-04 00:28:01,141 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_C.parquet
+2026-06-04 00:28:01,147 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_D.parquet
+2026-06-04 00:28:01,152 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_A.parquet
+2026-06-04 00:28:01,157 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_B.parquet
+2026-06-04 00:28:01,167 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_C.parquet
+2026-06-04 00:28:01,173 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_D.parquet
+2026-06-04 00:28:01,178 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_A.parquet
+2026-06-04 00:28:01,183 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_B.parquet
+2026-06-04 00:28:01,188 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_C.parquet
+2026-06-04 00:28:01,198 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_D.parquet
+2026-06-04 00:28:01,204 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_A.parquet
+2026-06-04 00:28:01,204 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_B.parquet
+2026-06-04 00:28:01,212 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_C.parquet
+2026-06-04 00:28:01,212 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_D.parquet
+2026-06-04 00:28:01,220 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_A.parquet
+2026-06-04 00:28:01,220 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_B.parquet
+2026-06-04 00:28:01,229 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_C.parquet
+2026-06-04 00:28:01,237 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_D.parquet
+2026-06-04 00:28:01,245 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_A.parquet
+2026-06-04 00:28:01,263 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_B.parquet
+2026-06-04 00:28:01,263 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_C.parquet
+2026-06-04 00:28:01,269 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_D.parquet
+2026-06-04 00:28:01,277 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_A.parquet
+2026-06-04 00:28:01,279 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_B.parquet
+2026-06-04 00:28:01,279 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_C.parquet
+2026-06-04 00:28:01,279 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_D.parquet
+2026-06-04 00:28:01,296 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_A.parquet
+2026-06-04 00:28:01,304 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_B.parquet
+2026-06-04 00:28:01,312 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_C.parquet
+2026-06-04 00:28:01,312 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_D.parquet
+2026-06-04 00:28:01,320 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_A.parquet
+2026-06-04 00:28:01,320 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_B.parquet
+2026-06-04 00:28:01,337 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_C.parquet
+2026-06-04 00:28:01,337 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_D.parquet
+2026-06-04 00:28:01,353 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_A.parquet
+2026-06-04 00:28:01,353 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_B.parquet
+2026-06-04 00:28:01,362 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_C.parquet
+2026-06-04 00:28:01,362 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_D.parquet
+2026-06-04 00:28:01,370 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_A.parquet
+2026-06-04 00:28:01,370 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_B.parquet
+2026-06-04 00:28:01,379 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_C.parquet
+2026-06-04 00:28:01,388 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_D.parquet
+2026-06-04 00:28:01,393 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_A.parquet
+2026-06-04 00:28:01,398 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_B.parquet
+2026-06-04 00:28:01,403 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_C.parquet
+2026-06-04 00:28:01,408 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_D.parquet
+2026-06-04 00:28:01,413 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_A.parquet
+2026-06-04 00:28:01,418 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_B.parquet
+2026-06-04 00:28:01,423 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_C.parquet
+2026-06-04 00:28:01,428 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_D.parquet
+2026-06-04 00:28:01,433 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_A.parquet
+2026-06-04 00:28:01,438 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_B.parquet
+2026-06-04 00:28:01,438 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_C.parquet
+2026-06-04 00:28:01,447 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_D.parquet
+2026-06-04 00:28:01,452 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_A.parquet
+2026-06-04 00:28:01,461 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_B.parquet
+2026-06-04 00:28:01,469 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_C.parquet
+2026-06-04 00:28:01,469 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_D.parquet
+2026-06-04 00:28:03,033 | INFO | Loaded existing l3_feature_table.csv (1287 rows). Set FORCE_REAGGREGATE=True to rebuild.
+2026-06-04 00:28:04,042 | INFO | QC: total=1287 valid=1274 excluded=13
+2026-06-04 00:28:04,149 | INFO | Loaded existing l3_feature_table_with_z.csv. Set FORCE_RESTANDARDIZE=True to rebuild.
+2026-06-04 00:28:04,357 | INFO | Clustering input: 1274 rows x 32 features
+2026-06-04 00:28:06,667 | INFO | K=2 BIC=83762.4 AIC=83098.1 sil=0.217 min_ratio=0.319
+2026-06-04 00:28:07,330 | INFO | K=3 BIC=75087.1 AIC=74088.1 sil=0.063 min_ratio=0.157
+2026-06-04 00:28:08,023 | INFO | K=4 BIC=59868.5 AIC=58534.7 sil=-0.023 min_ratio=0.116
+2026-06-04 00:28:09,020 | INFO | K=5 BIC=48813.0 AIC=47144.4 sil=-0.067 min_ratio=0.093
+2026-06-04 00:28:10,150 | INFO | K=6 BIC=42234.7 AIC=40231.4 sil=-0.091 min_ratio=0.071
+2026-06-04 00:28:11,370 | INFO | K=7 BIC=41179.6 AIC=38841.6 sil=-0.096 min_ratio=0.059
+2026-06-04 00:28:12,725 | INFO | K=8 BIC=37318.5 AIC=34645.7 sil=-0.118 min_ratio=0.045
+2026-06-04 00:28:15,470 | INFO | Stability K=2 mean_ARI=0.851
+2026-06-04 00:28:17,894 | INFO | Stability K=3 mean_ARI=0.784
+2026-06-04 00:28:20,669 | INFO | Stability K=4 mean_ARI=0.594
+2026-06-04 00:28:24,001 | INFO | Stability K=5 mean_ARI=0.636
+2026-06-04 00:28:27,327 | INFO | Stability K=6 mean_ARI=0.689
+2026-06-04 00:28:30,994 | INFO | Stability K=7 mean_ARI=0.603
+2026-06-04 00:28:35,345 | INFO | Stability K=8 mean_ARI=0.539
+2026-06-04 00:28:35,373 | WARNING | Loaded GMM K=5 != BEST_K=3 -> refitting with BEST_K.
+2026-06-04 00:28:35,964 | INFO | Fitted & saved final GMM (K=3)
+2026-06-04 00:28:35,964 | INFO | Assigned clusters. sizes={'C2': 562, 'C3': 512, 'C1': 200}
+2026-06-04 00:28:36,662 | INFO | Saved cluster summaries & 15 representatives
+2026-06-04 00:28:37,974 | INFO | Saved l3_mapping.csv (1287 rows) & l3_mapping_wide.csv (429 rows)
+2026-06-04 00:28:39,894 | INFO | Saved l3_config.json
+2026-06-04 00:37:50,120 | INFO | ============================================================
+2026-06-04 00:37:50,120 | INFO | L3 run started. DEBUG=False OUTPUT_ROOT=D:\labv2\L3\outputs_l3
+2026-06-04 00:37:50,120 | INFO | Library versions: {'torch': '2.12.0+cu126', 'cv2': '4.11.0', 'mediapipe': '0.10.21', 'scipy': '1.17.1', 'sklearn': '1.9.0', 'pandas': '3.0.3', 'numpy': '1.26.4', 'matplotlib': '3.10.9', 'seaborn': '0.13.2', 'tqdm': '4.67.3', 'joblib': '1.5.3', 'pyarrow': '24.0.0', 'psutil': '7.2.2', 'cupy': 'NOT INSTALLED (ModuleNotFoundError)', 'hdbscan': 'NOT INSTALLED (ModuleNotFoundError)'}
+2026-06-04 00:37:50,120 | INFO | GPU info: {'torch_version': '2.12.0+cu126', 'torch_cuda_version': '12.6', 'gpu_name': 'NVIDIA A30', 'gpu_count': 1}
+2026-06-04 00:37:50,149 | INFO | Discovered 16 session folders
+2026-06-04 00:37:50,284 | INFO | Validation: 16 OK, 0 excluded
+2026-06-04 00:37:50,360 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_A.parquet
+2026-06-04 00:37:50,404 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_B.parquet
+2026-06-04 00:37:50,414 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_C.parquet
+2026-06-04 00:37:50,426 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_D.parquet
+2026-06-04 00:37:50,431 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_A.parquet
+2026-06-04 00:37:50,439 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_B.parquet
+2026-06-04 00:37:50,439 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_C.parquet
+2026-06-04 00:37:50,448 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_D.parquet
+2026-06-04 00:37:50,448 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_A.parquet
+2026-06-04 00:37:50,456 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_B.parquet
+2026-06-04 00:37:50,464 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_C.parquet
+2026-06-04 00:37:50,464 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_D.parquet
+2026-06-04 00:37:50,473 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_A.parquet
+2026-06-04 00:37:50,481 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_B.parquet
+2026-06-04 00:37:50,485 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_C.parquet
+2026-06-04 00:37:50,485 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_D.parquet
+2026-06-04 00:37:50,493 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_A.parquet
+2026-06-04 00:37:50,501 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_B.parquet
+2026-06-04 00:37:50,501 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_C.parquet
+2026-06-04 00:37:50,509 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_D.parquet
+2026-06-04 00:37:50,519 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_A.parquet
+2026-06-04 00:37:50,527 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_B.parquet
+2026-06-04 00:37:50,527 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_C.parquet
+2026-06-04 00:37:50,535 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_D.parquet
+2026-06-04 00:37:50,535 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_A.parquet
+2026-06-04 00:37:50,544 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_B.parquet
+2026-06-04 00:37:50,544 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_C.parquet
+2026-06-04 00:37:50,554 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_D.parquet
+2026-06-04 00:37:50,554 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_A.parquet
+2026-06-04 00:37:50,562 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_B.parquet
+2026-06-04 00:37:50,570 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_C.parquet
+2026-06-04 00:37:50,570 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_D.parquet
+2026-06-04 00:37:50,578 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_A.parquet
+2026-06-04 00:37:50,578 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_B.parquet
+2026-06-04 00:37:50,586 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_C.parquet
+2026-06-04 00:37:50,594 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_D.parquet
+2026-06-04 00:37:50,594 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_A.parquet
+2026-06-04 00:37:50,594 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_B.parquet
+2026-06-04 00:37:50,610 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_C.parquet
+2026-06-04 00:37:50,610 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_D.parquet
+2026-06-04 00:37:50,619 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_A.parquet
+2026-06-04 00:37:50,627 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_B.parquet
+2026-06-04 00:37:50,628 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_C.parquet
+2026-06-04 00:37:50,635 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_D.parquet
+2026-06-04 00:37:50,644 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_A.parquet
+2026-06-04 00:37:50,644 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_B.parquet
+2026-06-04 00:37:50,652 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_C.parquet
+2026-06-04 00:37:50,660 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_D.parquet
+2026-06-04 00:37:50,668 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_A.parquet
+2026-06-04 00:37:50,669 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_B.parquet
+2026-06-04 00:37:50,677 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_C.parquet
+2026-06-04 00:37:50,677 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_D.parquet
+2026-06-04 00:37:50,685 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_A.parquet
+2026-06-04 00:37:50,685 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_B.parquet
+2026-06-04 00:37:50,693 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_C.parquet
+2026-06-04 00:37:50,701 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_D.parquet
+2026-06-04 00:37:50,701 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_A.parquet
+2026-06-04 00:37:50,710 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_B.parquet
+2026-06-04 00:37:50,710 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_C.parquet
+2026-06-04 00:37:50,719 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_D.parquet
+2026-06-04 00:37:50,727 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_A.parquet
+2026-06-04 00:37:50,735 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_B.parquet
+2026-06-04 00:37:50,743 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_C.parquet
+2026-06-04 00:37:50,746 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_D.parquet
+2026-06-04 00:37:52,211 | INFO | Loaded existing l3_feature_table.csv (1287 rows). Set FORCE_REAGGREGATE=True to rebuild.
+2026-06-04 00:37:53,198 | INFO | QC: total=1287 valid=1274 excluded=13
+2026-06-04 00:37:53,306 | INFO | Loaded existing l3_feature_table_with_z.csv. Set FORCE_RESTANDARDIZE=True to rebuild.
+2026-06-04 00:37:53,497 | INFO | PCA enabled: 32 z-features -> 16 components (91.6% variance retained)
+2026-06-04 00:37:53,497 | INFO | Clustering input: 1274 rows x 16 dims
+2026-06-04 00:37:55,674 | INFO | K=2 BIC=55236.0 AIC=54901.2 sil=0.219 min_ratio=0.265
+2026-06-04 00:37:56,349 | INFO | K=3 BIC=53823.2 AIC=53318.5 sil=0.038 min_ratio=0.124
+2026-06-04 00:37:57,010 | INFO | K=4 BIC=53404.7 AIC=52730.1 sil=-0.045 min_ratio=0.121
+2026-06-04 00:37:57,797 | INFO | K=5 BIC=53095.4 AIC=52250.8 sil=-0.036 min_ratio=0.070
+2026-06-04 00:37:58,692 | INFO | K=6 BIC=52846.1 AIC=51831.6 sil=-0.040 min_ratio=0.057
+2026-06-04 00:37:59,782 | INFO | K=7 BIC=52740.5 AIC=51556.0 sil=-0.036 min_ratio=0.043
+2026-06-04 00:38:00,851 | INFO | K=8 BIC=52631.0 AIC=51276.6 sil=-0.045 min_ratio=0.048
+2026-06-04 00:38:03,549 | INFO | Stability K=2 mean_ARI=0.931
+2026-06-04 00:38:05,502 | INFO | Stability K=3 mean_ARI=0.917
+2026-06-04 00:38:07,698 | INFO | Stability K=4 mean_ARI=0.773
+2026-06-04 00:38:10,333 | INFO | Stability K=5 mean_ARI=0.634
+2026-06-04 00:38:13,266 | INFO | Stability K=6 mean_ARI=0.606
+2026-06-04 00:38:16,731 | INFO | Stability K=7 mean_ARI=0.574
+2026-06-04 00:38:20,214 | INFO | Stability K=8 mean_ARI=0.619
+2026-06-04 00:38:20,232 | WARNING | Loaded GMM was trained on 32 features but input now has 16 (feature set changed) -> refitting.
+2026-06-04 00:38:20,960 | INFO | Fitted & saved final GMM (K=5) on PCA input
+2026-06-04 00:38:20,968 | INFO | Assigned clusters. sizes={'C2': 584, 'C4': 266, 'C3': 225, 'C1': 110, 'C5': 89}
+2026-06-04 00:38:21,833 | INFO | Saved cluster summaries & 25 representatives
+2026-06-04 00:38:23,257 | INFO | Saved l3_mapping.csv (1287 rows) & l3_mapping_wide.csv (429 rows)
+2026-06-04 00:38:25,453 | INFO | Saved l3_config.json
+2026-06-04 02:31:57,957 | INFO | ============================================================
+2026-06-04 02:31:57,959 | INFO | L3 run started. DEBUG=False OUTPUT_ROOT=d:\labv2\L3\outputs_l3
+2026-06-04 02:31:57,959 | INFO | Library versions: {'torch': '2.12.0+cu126', 'cv2': '4.11.0', 'mediapipe': '0.10.21', 'scipy': '1.17.1', 'sklearn': '1.9.0', 'pandas': '3.0.3', 'numpy': '1.26.4', 'matplotlib': '3.10.9', 'seaborn': '0.13.2', 'tqdm': '4.67.3', 'joblib': '1.5.3', 'pyarrow': '24.0.0', 'psutil': '7.2.2', 'cupy': 'NOT INSTALLED (ModuleNotFoundError)', 'hdbscan': 'NOT INSTALLED (ModuleNotFoundError)'}
+2026-06-04 02:31:57,963 | INFO | GPU info: {'torch_version': '2.12.0+cu126', 'torch_cuda_version': '12.6', 'gpu_name': 'NVIDIA A30', 'gpu_count': 1}
+2026-06-04 02:31:58,015 | INFO | Discovered 16 session folders
+2026-06-04 02:31:58,242 | INFO | Validation: 16 OK, 0 excluded
+2026-06-04 02:31:58,360 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_A.parquet
+2026-06-04 02:31:58,397 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_B.parquet
+2026-06-04 02:31:58,405 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_C.parquet
+2026-06-04 02:31:58,413 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_D.parquet
+2026-06-04 02:31:58,420 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_A.parquet
+2026-06-04 02:31:58,427 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_B.parquet
+2026-06-04 02:31:58,434 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_C.parquet
+2026-06-04 02:31:58,441 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_D.parquet
+2026-06-04 02:31:58,447 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_A.parquet
+2026-06-04 02:31:58,454 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_B.parquet
+2026-06-04 02:31:58,461 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_C.parquet
+2026-06-04 02:31:58,469 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_D.parquet
+2026-06-04 02:31:58,475 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_A.parquet
+2026-06-04 02:31:58,481 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_B.parquet
+2026-06-04 02:31:58,488 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_C.parquet
+2026-06-04 02:31:58,495 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_D.parquet
+2026-06-04 02:31:58,507 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_A.parquet
+2026-06-04 02:31:58,518 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_B.parquet
+2026-06-04 02:31:58,526 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_C.parquet
+2026-06-04 02:31:58,536 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_D.parquet
+2026-06-04 02:31:58,543 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_A.parquet
+2026-06-04 02:31:58,551 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_B.parquet
+2026-06-04 02:31:58,560 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_C.parquet
+2026-06-04 02:31:58,572 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_D.parquet
+2026-06-04 02:31:58,580 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_A.parquet
+2026-06-04 02:31:58,587 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_B.parquet
+2026-06-04 02:31:58,594 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_C.parquet
+2026-06-04 02:31:58,601 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_D.parquet
+2026-06-04 02:31:58,608 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_A.parquet
+2026-06-04 02:31:58,616 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_B.parquet
+2026-06-04 02:31:58,624 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_C.parquet
+2026-06-04 02:31:58,634 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_D.parquet
+2026-06-04 02:31:58,649 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_A.parquet
+2026-06-04 02:31:58,656 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_B.parquet
+2026-06-04 02:31:58,663 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_C.parquet
+2026-06-04 02:31:58,671 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_D.parquet
+2026-06-04 02:31:58,678 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_A.parquet
+2026-06-04 02:31:58,685 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_B.parquet
+2026-06-04 02:31:58,692 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_C.parquet
+2026-06-04 02:31:58,699 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_D.parquet
+2026-06-04 02:31:58,707 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_A.parquet
+2026-06-04 02:31:58,714 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_B.parquet
+2026-06-04 02:31:58,721 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_C.parquet
+2026-06-04 02:31:58,727 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_D.parquet
+2026-06-04 02:31:58,736 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_A.parquet
+2026-06-04 02:31:58,743 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_B.parquet
+2026-06-04 02:31:58,752 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_C.parquet
+2026-06-04 02:31:58,759 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_D.parquet
+2026-06-04 02:31:58,766 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_A.parquet
+2026-06-04 02:31:58,772 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_B.parquet
+2026-06-04 02:31:58,779 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_C.parquet
+2026-06-04 02:31:58,786 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_D.parquet
+2026-06-04 02:31:58,793 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_A.parquet
+2026-06-04 02:31:58,800 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_B.parquet
+2026-06-04 02:31:58,807 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_C.parquet
+2026-06-04 02:31:58,813 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_D.parquet
+2026-06-04 02:31:58,820 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_A.parquet
+2026-06-04 02:31:58,826 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_B.parquet
+2026-06-04 02:31:58,833 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_C.parquet
+2026-06-04 02:31:58,840 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_D.parquet
+2026-06-04 02:31:58,846 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_A.parquet
+2026-06-04 02:31:58,853 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_B.parquet
+2026-06-04 02:31:58,860 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_C.parquet
+2026-06-04 02:31:58,869 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_D.parquet
+2026-06-04 02:32:00,732 | INFO | Loaded existing l3_feature_table.csv (1287 rows). Set FORCE_REAGGREGATE=True to rebuild.
+2026-06-04 02:32:02,201 | INFO | QC: total=1287 valid=1274 excluded=13
+2026-06-04 02:32:02,437 | INFO | Loaded existing l3_feature_table_with_z.csv. Set FORCE_RESTANDARDIZE=True to rebuild.
+2026-06-04 02:32:02,493 | INFO | PCA disabled: clustering on 32 raw z-features
+2026-06-04 02:32:02,495 | INFO | Clustering input: 1274 rows x 32 dims
+2026-06-04 02:32:04,963 | INFO | K=2 BIC=83762.4 AIC=83098.1 sil=0.217 min_ratio=0.319
+2026-06-04 02:32:05,892 | INFO | K=3 BIC=75087.1 AIC=74088.1 sil=0.063 min_ratio=0.157
+2026-06-04 02:32:06,872 | INFO | K=4 BIC=59868.5 AIC=58534.7 sil=-0.023 min_ratio=0.116
+2026-06-04 02:32:08,233 | INFO | K=5 BIC=48813.0 AIC=47144.4 sil=-0.067 min_ratio=0.093
+2026-06-04 02:32:09,379 | INFO | K=6 BIC=42234.7 AIC=40231.4 sil=-0.091 min_ratio=0.071
+2026-06-04 02:32:10,563 | INFO | K=7 BIC=41179.6 AIC=38841.6 sil=-0.096 min_ratio=0.059
+2026-06-04 02:32:11,961 | INFO | K=8 BIC=37318.5 AIC=34645.7 sil=-0.118 min_ratio=0.045
+2026-06-04 02:32:14,827 | INFO | Stability K=2 mean_ARI=0.851
+2026-06-04 02:32:17,332 | INFO | Stability K=3 mean_ARI=0.784
+2026-06-04 02:32:20,113 | INFO | Stability K=4 mean_ARI=0.594
+2026-06-04 02:32:23,484 | INFO | Stability K=5 mean_ARI=0.636
+2026-06-04 02:32:26,870 | INFO | Stability K=6 mean_ARI=0.689
+2026-06-04 02:32:30,593 | INFO | Stability K=7 mean_ARI=0.603
+2026-06-04 02:32:35,073 | INFO | Stability K=8 mean_ARI=0.539
+2026-06-04 02:32:35,099 | WARNING | Loaded GMM was trained on 16 features but input now has 32 (feature set changed) -> refitting.
+2026-06-04 02:32:35,709 | INFO | Fitted & saved final GMM (K=3) on raw z input
+2026-06-04 02:32:35,715 | INFO | Assigned clusters. sizes={'C2': 562, 'C3': 512, 'C1': 200}
+2026-06-04 02:32:36,426 | INFO | Saved cluster summaries & 15 representatives
+2026-06-04 02:32:37,931 | INFO | Saved l3_mapping.csv (1287 rows) & l3_mapping_wide.csv (429 rows)
+2026-06-04 02:32:40,155 | INFO | Saved l3_config.json
+2026-06-04 03:02:59,912 | INFO | ============================================================
+2026-06-04 03:02:59,912 | INFO | L3 run started. DEBUG=False OUTPUT_ROOT=D:\labv2\L3\outputs_l3
+2026-06-04 03:02:59,912 | INFO | Library versions: {'torch': '2.12.0+cu126', 'cv2': '4.11.0', 'mediapipe': '0.10.21', 'scipy': '1.17.1', 'sklearn': '1.9.0', 'pandas': '3.0.3', 'numpy': '1.26.4', 'matplotlib': '3.10.9', 'seaborn': '0.13.2', 'tqdm': '4.67.3', 'joblib': '1.5.3', 'pyarrow': '24.0.0', 'psutil': '7.2.2', 'cupy': 'NOT INSTALLED (ModuleNotFoundError)', 'hdbscan': 'NOT INSTALLED (ModuleNotFoundError)'}
+2026-06-04 03:02:59,912 | INFO | GPU info: {'torch_version': '2.12.0+cu126', 'torch_cuda_version': '12.6', 'gpu_name': 'NVIDIA A30', 'gpu_count': 1}
+2026-06-04 03:02:59,958 | INFO | Discovered 16 session folders
+2026-06-04 03:03:00,097 | INFO | Validation: 16 OK, 0 excluded
+2026-06-04 03:03:00,172 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_A.parquet
+2026-06-04 03:03:00,205 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_B.parquet
+2026-06-04 03:03:00,214 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_C.parquet
+2026-06-04 03:03:00,215 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_D.parquet
+2026-06-04 03:03:00,223 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_A.parquet
+2026-06-04 03:03:00,231 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_B.parquet
+2026-06-04 03:03:00,239 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_C.parquet
+2026-06-04 03:03:00,239 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_D.parquet
+2026-06-04 03:03:00,248 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_A.parquet
+2026-06-04 03:03:00,256 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_B.parquet
+2026-06-04 03:03:00,263 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_C.parquet
+2026-06-04 03:03:00,271 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_D.parquet
+2026-06-04 03:03:00,279 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_A.parquet
+2026-06-04 03:03:00,288 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_B.parquet
+2026-06-04 03:03:00,288 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_C.parquet
+2026-06-04 03:03:00,297 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_D.parquet
+2026-06-04 03:03:00,302 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_A.parquet
+2026-06-04 03:03:00,310 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_B.parquet
+2026-06-04 03:03:00,310 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_C.parquet
+2026-06-04 03:03:00,318 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_D.parquet
+2026-06-04 03:03:00,326 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_A.parquet
+2026-06-04 03:03:00,334 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_B.parquet
+2026-06-04 03:03:00,342 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_C.parquet
+2026-06-04 03:03:00,343 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_D.parquet
+2026-06-04 03:03:00,351 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_A.parquet
+2026-06-04 03:03:00,351 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_B.parquet
+2026-06-04 03:03:00,359 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_C.parquet
+2026-06-04 03:03:00,359 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_D.parquet
+2026-06-04 03:03:00,368 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_A.parquet
+2026-06-04 03:03:00,368 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_B.parquet
+2026-06-04 03:03:00,377 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_C.parquet
+2026-06-04 03:03:00,385 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_D.parquet
+2026-06-04 03:03:00,385 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_A.parquet
+2026-06-04 03:03:00,393 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_B.parquet
+2026-06-04 03:03:00,393 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_C.parquet
+2026-06-04 03:03:00,401 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_D.parquet
+2026-06-04 03:03:00,401 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_A.parquet
+2026-06-04 03:03:00,409 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_B.parquet
+2026-06-04 03:03:00,417 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_C.parquet
+2026-06-04 03:03:00,426 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_D.parquet
+2026-06-04 03:03:00,434 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_A.parquet
+2026-06-04 03:03:00,434 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_B.parquet
+2026-06-04 03:03:00,442 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_C.parquet
+2026-06-04 03:03:00,442 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_D.parquet
+2026-06-04 03:03:00,451 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_A.parquet
+2026-06-04 03:03:00,460 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_B.parquet
+2026-06-04 03:03:00,460 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_C.parquet
+2026-06-04 03:03:00,468 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_D.parquet
+2026-06-04 03:03:00,468 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_A.parquet
+2026-06-04 03:03:00,476 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_B.parquet
+2026-06-04 03:03:00,476 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_C.parquet
+2026-06-04 03:03:00,485 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_D.parquet
+2026-06-04 03:03:00,485 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_A.parquet
+2026-06-04 03:03:00,501 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_B.parquet
+2026-06-04 03:03:00,509 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_C.parquet
+2026-06-04 03:03:00,517 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_D.parquet
+2026-06-04 03:03:00,527 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_A.parquet
+2026-06-04 03:03:00,535 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_B.parquet
+2026-06-04 03:03:00,543 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_C.parquet
+2026-06-04 03:03:00,552 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_D.parquet
+2026-06-04 03:03:00,552 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_A.parquet
+2026-06-04 03:03:00,561 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_B.parquet
+2026-06-04 03:03:00,568 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_C.parquet
+2026-06-04 03:03:00,568 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_D.parquet
+2026-06-04 03:03:01,992 | INFO | Loaded existing l3_feature_table.csv (1287 rows). Set FORCE_REAGGREGATE=True to rebuild.
+2026-06-04 03:03:02,937 | INFO | QC: total=1287 valid=1274 excluded=13
+2026-06-04 03:03:03,055 | INFO | Loaded existing l3_feature_table_with_z.csv. Set FORCE_RESTANDARDIZE=True to rebuild.
+2026-06-04 03:03:03,241 | INFO | PCA disabled: clustering on 32 raw z-features
+2026-06-04 03:03:03,241 | INFO | Clustering input: 1274 rows x 32 dims
+2026-06-04 03:03:05,471 | INFO | K=2 BIC=83762.4 AIC=83098.1 sil=0.217 min_ratio=0.319
+2026-06-04 03:03:06,112 | INFO | K=3 BIC=75087.1 AIC=74088.1 sil=0.063 min_ratio=0.157
+2026-06-04 03:03:06,789 | INFO | K=4 BIC=59868.5 AIC=58534.7 sil=-0.023 min_ratio=0.116
+2026-06-04 03:03:07,776 | INFO | K=5 BIC=48813.0 AIC=47144.4 sil=-0.067 min_ratio=0.093
+2026-06-04 03:03:08,786 | INFO | K=6 BIC=42234.7 AIC=40231.4 sil=-0.091 min_ratio=0.071
+2026-06-04 03:03:09,885 | INFO | K=7 BIC=41179.6 AIC=38841.6 sil=-0.096 min_ratio=0.059
+2026-06-04 03:03:11,200 | INFO | K=8 BIC=37318.5 AIC=34645.7 sil=-0.118 min_ratio=0.045
+2026-06-04 03:03:13,997 | INFO | Stability K=2 mean_ARI=0.851
+2026-06-04 03:03:16,465 | INFO | Stability K=3 mean_ARI=0.784
+2026-06-04 03:03:19,211 | INFO | Stability K=4 mean_ARI=0.594
+2026-06-04 03:03:22,567 | INFO | Stability K=5 mean_ARI=0.636
+2026-06-04 03:03:25,922 | INFO | Stability K=6 mean_ARI=0.689
+2026-06-04 03:03:29,641 | INFO | Stability K=7 mean_ARI=0.603
+2026-06-04 03:03:33,986 | INFO | Stability K=8 mean_ARI=0.539
+2026-06-04 03:03:34,001 | INFO | Loaded existing GMM (K=3). Set FORCE_REFIT_GMM=True to refit.
+2026-06-04 03:03:34,009 | INFO | Assigned clusters. sizes={'C2': 562, 'C3': 512, 'C1': 200}
+2026-06-04 03:03:34,731 | INFO |   C1 representatives span 5 distinct videos/people
+2026-06-04 03:03:34,740 | INFO |   C2 representatives span 5 distinct videos/people
+2026-06-04 03:03:34,740 | INFO |   C3 representatives span 5 distinct videos/people
+2026-06-04 03:03:34,740 | INFO | Saved cluster summaries & 15 representatives
+2026-06-04 03:03:36,011 | INFO | Saved l3_mapping.csv (1287 rows) & l3_mapping_wide.csv (429 rows)
+2026-06-04 03:03:37,866 | INFO | Saved l3_config.json
+2026-06-04 03:22:58,062 | INFO | ============================================================
+2026-06-04 03:22:58,063 | INFO | L3 run started. DEBUG=False OUTPUT_ROOT=d:\labv2\L3\outputs_l3
+2026-06-04 03:22:58,064 | INFO | Library versions: {'torch': '2.12.0+cu126', 'cv2': '4.11.0', 'mediapipe': '0.10.21', 'scipy': '1.17.1', 'sklearn': '1.9.0', 'pandas': '3.0.3', 'numpy': '1.26.4', 'matplotlib': '3.10.9', 'seaborn': '0.13.2', 'tqdm': '4.67.3', 'joblib': '1.5.3', 'pyarrow': '24.0.0', 'psutil': '7.2.2', 'cupy': 'NOT INSTALLED (ModuleNotFoundError)', 'hdbscan': 'NOT INSTALLED (ModuleNotFoundError)'}
+2026-06-04 03:22:58,065 | INFO | GPU info: {'torch_version': '2.12.0+cu126', 'torch_cuda_version': '12.6', 'gpu_name': 'NVIDIA A30', 'gpu_count': 1}
+2026-06-04 03:22:58,100 | INFO | Discovered 16 session folders
+2026-06-04 03:22:58,269 | INFO | Validation: 16 OK, 0 excluded
+2026-06-04 03:22:58,347 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_A.parquet
+2026-06-04 03:22:58,379 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_B.parquet
+2026-06-04 03:22:58,385 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_C.parquet
+2026-06-04 03:22:58,390 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_D.parquet
+2026-06-04 03:22:58,395 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_A.parquet
+2026-06-04 03:22:58,400 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_B.parquet
+2026-06-04 03:22:58,406 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_C.parquet
+2026-06-04 03:22:58,411 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_D.parquet
+2026-06-04 03:22:58,416 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_A.parquet
+2026-06-04 03:22:58,421 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_B.parquet
+2026-06-04 03:22:58,427 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_C.parquet
+2026-06-04 03:22:58,432 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_D.parquet
+2026-06-04 03:22:58,437 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_A.parquet
+2026-06-04 03:22:58,442 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_B.parquet
+2026-06-04 03:22:58,448 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_C.parquet
+2026-06-04 03:22:58,453 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_D.parquet
+2026-06-04 03:22:58,458 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_A.parquet
+2026-06-04 03:22:58,463 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_B.parquet
+2026-06-04 03:22:58,468 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_C.parquet
+2026-06-04 03:22:58,473 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_D.parquet
+2026-06-04 03:22:58,477 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_A.parquet
+2026-06-04 03:22:58,483 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_B.parquet
+2026-06-04 03:22:58,491 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_C.parquet
+2026-06-04 03:22:58,496 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_D.parquet
+2026-06-04 03:22:58,501 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_A.parquet
+2026-06-04 03:22:58,505 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_B.parquet
+2026-06-04 03:22:58,510 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_C.parquet
+2026-06-04 03:22:58,515 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_D.parquet
+2026-06-04 03:22:58,519 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_A.parquet
+2026-06-04 03:22:58,524 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_B.parquet
+2026-06-04 03:22:58,529 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_C.parquet
+2026-06-04 03:22:58,536 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_D.parquet
+2026-06-04 03:22:58,541 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_A.parquet
+2026-06-04 03:22:58,545 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_B.parquet
+2026-06-04 03:22:58,551 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_C.parquet
+2026-06-04 03:22:58,557 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_D.parquet
+2026-06-04 03:22:58,561 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_A.parquet
+2026-06-04 03:22:58,566 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_B.parquet
+2026-06-04 03:22:58,570 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_C.parquet
+2026-06-04 03:22:58,575 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_D.parquet
+2026-06-04 03:22:58,580 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_A.parquet
+2026-06-04 03:22:58,585 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_B.parquet
+2026-06-04 03:22:58,591 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_C.parquet
+2026-06-04 03:22:58,595 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_D.parquet
+2026-06-04 03:22:58,601 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_A.parquet
+2026-06-04 03:22:58,605 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_B.parquet
+2026-06-04 03:22:58,610 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_C.parquet
+2026-06-04 03:22:58,615 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_D.parquet
+2026-06-04 03:22:58,619 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_A.parquet
+2026-06-04 03:22:58,624 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_B.parquet
+2026-06-04 03:22:58,628 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_C.parquet
+2026-06-04 03:22:58,633 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_D.parquet
+2026-06-04 03:22:58,638 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_A.parquet
+2026-06-04 03:22:58,642 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_B.parquet
+2026-06-04 03:22:58,647 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_C.parquet
+2026-06-04 03:22:58,652 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_D.parquet
+2026-06-04 03:22:58,657 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_A.parquet
+2026-06-04 03:22:58,661 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_B.parquet
+2026-06-04 03:22:58,667 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_C.parquet
+2026-06-04 03:22:58,672 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_D.parquet
+2026-06-04 03:22:58,677 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_A.parquet
+2026-06-04 03:22:58,681 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_B.parquet
+2026-06-04 03:22:58,686 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_C.parquet
+2026-06-04 03:22:58,690 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_D.parquet
+2026-06-04 03:23:00,407 | INFO | Loaded existing l3_feature_table.csv (1287 rows). Set FORCE_REAGGREGATE=True to rebuild.
+2026-06-04 03:23:01,770 | INFO | QC: total=1287 valid=1274 excluded=13
+2026-06-04 03:23:01,936 | INFO | Loaded existing l3_feature_table_with_z.csv. Set FORCE_RESTANDARDIZE=True to rebuild.
+2026-06-04 03:23:02,165 | INFO | PCA enabled: 32 z-features -> 16 components (91.6% variance retained)
+2026-06-04 03:23:02,167 | INFO | Clustering input: 1274 rows x 16 dims
+2026-06-04 03:23:04,516 | INFO | K=2 BIC=55236.0 AIC=54901.2 sil=0.219 min_ratio=0.265
+2026-06-04 03:23:05,509 | INFO | K=3 BIC=53823.2 AIC=53318.5 sil=0.038 min_ratio=0.124
+2026-06-04 03:23:06,417 | INFO | K=4 BIC=53404.7 AIC=52730.1 sil=-0.045 min_ratio=0.121
+2026-06-04 03:23:07,286 | INFO | K=5 BIC=53095.4 AIC=52250.8 sil=-0.036 min_ratio=0.070
+2026-06-04 03:23:08,289 | INFO | K=6 BIC=52846.1 AIC=51831.6 sil=-0.040 min_ratio=0.057
+2026-06-04 03:23:09,477 | INFO | K=7 BIC=52740.5 AIC=51556.0 sil=-0.036 min_ratio=0.043
+2026-06-04 03:23:10,629 | INFO | K=8 BIC=52631.0 AIC=51276.6 sil=-0.045 min_ratio=0.048
+2026-06-04 03:23:13,456 | INFO | Stability K=2 mean_ARI=0.931
+2026-06-04 03:23:15,490 | INFO | Stability K=3 mean_ARI=0.917
+2026-06-04 03:23:17,774 | INFO | Stability K=4 mean_ARI=0.773
+2026-06-04 03:23:20,514 | INFO | Stability K=5 mean_ARI=0.634
+2026-06-04 03:23:23,519 | INFO | Stability K=6 mean_ARI=0.606
+2026-06-04 03:23:26,944 | INFO | Stability K=7 mean_ARI=0.574
+2026-06-04 03:23:30,456 | INFO | Stability K=8 mean_ARI=0.619
+2026-06-04 03:23:30,475 | WARNING | Loaded GMM was trained on 32 features but input now has 16 (feature set changed) -> refitting.
+2026-06-04 03:23:31,220 | INFO | Fitted & saved final GMM (K=5) on PCA input
+2026-06-04 03:23:31,227 | INFO | Assigned clusters. sizes={'C2': 584, 'C4': 266, 'C3': 225, 'C1': 110, 'C5': 89}
+2026-06-04 03:23:32,138 | INFO |   C1 representatives span 5 distinct videos/people
+2026-06-04 03:23:32,140 | INFO |   C2 representatives span 5 distinct videos/people
+2026-06-04 03:23:32,142 | INFO |   C3 representatives span 5 distinct videos/people
+2026-06-04 03:23:32,143 | INFO |   C4 representatives span 5 distinct videos/people
+2026-06-04 03:23:32,145 | INFO |   C5 representatives span 5 distinct videos/people
+2026-06-04 03:23:32,146 | INFO | Saved cluster summaries & 25 representatives
+2026-06-04 03:23:33,405 | INFO | Saved l3_mapping.csv (1287 rows) & l3_mapping_wide.csv (429 rows)
+2026-06-04 03:23:35,683 | INFO | Saved l3_config.json
+2026-06-04 04:37:57,092 | INFO | ============================================================
+2026-06-04 04:37:57,094 | INFO | L3 run started. DEBUG=False OUTPUT_ROOT=d:\labv2\L3\outputs_l3
+2026-06-04 04:37:57,095 | INFO | Library versions: {'torch': '2.12.0+cu126', 'cv2': '4.11.0', 'mediapipe': '0.10.21', 'scipy': '1.17.1', 'sklearn': '1.9.0', 'pandas': '3.0.3', 'numpy': '1.26.4', 'matplotlib': '3.10.9', 'seaborn': '0.13.2', 'tqdm': '4.67.3', 'joblib': '1.5.3', 'pyarrow': '24.0.0', 'psutil': '7.2.2', 'cupy': 'NOT INSTALLED (ModuleNotFoundError)', 'hdbscan': 'NOT INSTALLED (ModuleNotFoundError)'}
+2026-06-04 04:37:57,096 | INFO | GPU info: {'torch_version': '2.12.0+cu126', 'torch_cuda_version': '12.6', 'gpu_name': 'NVIDIA A30', 'gpu_count': 1}
+2026-06-04 04:37:57,131 | INFO | Discovered 16 session folders
+2026-06-04 04:37:57,762 | INFO | Validation: 16 OK, 0 excluded
+2026-06-04 04:37:57,893 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_A.parquet
+2026-06-04 04:37:57,914 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_B.parquet
+2026-06-04 04:37:57,934 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_C.parquet
+2026-06-04 04:37:57,953 | INFO | Cache hit, skip extraction: frame_features_20220117_session1_D.parquet
+2026-06-04 04:37:57,975 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_A.parquet
+2026-06-04 04:37:57,997 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_B.parquet
+2026-06-04 04:37:58,015 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_C.parquet
+2026-06-04 04:37:58,035 | INFO | Cache hit, skip extraction: frame_features_20220117_session2_D.parquet
+2026-06-04 04:37:58,054 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_A.parquet
+2026-06-04 04:37:58,073 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_B.parquet
+2026-06-04 04:37:58,093 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_C.parquet
+2026-06-04 04:37:58,111 | INFO | Cache hit, skip extraction: frame_features_20220117_session3_D.parquet
+2026-06-04 04:37:58,130 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_A.parquet
+2026-06-04 04:37:58,149 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_B.parquet
+2026-06-04 04:37:58,167 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_C.parquet
+2026-06-04 04:37:58,185 | INFO | Cache hit, skip extraction: frame_features_20220117_session4_D.parquet
+2026-06-04 04:37:58,210 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_A.parquet
+2026-06-04 04:37:58,229 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_B.parquet
+2026-06-04 04:37:58,260 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_C.parquet
+2026-06-04 04:37:58,280 | INFO | Cache hit, skip extraction: frame_features_20220117_session5_D.parquet
+2026-06-04 04:37:58,299 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_A.parquet
+2026-06-04 04:37:58,318 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_B.parquet
+2026-06-04 04:37:58,349 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_C.parquet
+2026-06-04 04:37:58,368 | INFO | Cache hit, skip extraction: frame_features_20220117_session6_D.parquet
+2026-06-04 04:37:58,388 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_A.parquet
+2026-06-04 04:37:58,406 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_B.parquet
+2026-06-04 04:37:58,425 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_C.parquet
+2026-06-04 04:37:58,444 | INFO | Cache hit, skip extraction: frame_features_20220225_session1_D.parquet
+2026-06-04 04:37:58,461 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_A.parquet
+2026-06-04 04:37:58,480 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_B.parquet
+2026-06-04 04:37:58,499 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_C.parquet
+2026-06-04 04:37:58,519 | INFO | Cache hit, skip extraction: frame_features_20220225_session2_D.parquet
+2026-06-04 04:37:58,538 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_A.parquet
+2026-06-04 04:37:58,559 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_B.parquet
+2026-06-04 04:37:58,580 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_C.parquet
+2026-06-04 04:37:58,614 | INFO | Cache hit, skip extraction: frame_features_20220227_session1_D.parquet
+2026-06-04 04:37:58,636 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_A.parquet
+2026-06-04 04:37:58,656 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_B.parquet
+2026-06-04 04:37:58,675 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_C.parquet
+2026-06-04 04:37:58,695 | INFO | Cache hit, skip extraction: frame_features_20220227_session2_D.parquet
+2026-06-04 04:37:58,713 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_A.parquet
+2026-06-04 04:37:58,732 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_B.parquet
+2026-06-04 04:37:58,750 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_C.parquet
+2026-06-04 04:37:58,769 | INFO | Cache hit, skip extraction: frame_features_20220227_session3_D.parquet
+2026-06-04 04:37:58,787 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_A.parquet
+2026-06-04 04:37:58,807 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_B.parquet
+2026-06-04 04:37:58,826 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_C.parquet
+2026-06-04 04:37:58,859 | INFO | Cache hit, skip extraction: frame_features_20220227_session4_D.parquet
+2026-06-04 04:37:58,878 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_A.parquet
+2026-06-04 04:37:58,896 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_B.parquet
+2026-06-04 04:37:58,915 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_C.parquet
+2026-06-04 04:37:58,949 | INFO | Cache hit, skip extraction: frame_features_20251125_session1_D.parquet
+2026-06-04 04:37:58,971 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_A.parquet
+2026-06-04 04:37:58,988 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_B.parquet
+2026-06-04 04:37:59,006 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_C.parquet
+2026-06-04 04:37:59,026 | INFO | Cache hit, skip extraction: frame_features_20251125_session2_D.parquet
+2026-06-04 04:37:59,050 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_A.parquet
+2026-06-04 04:37:59,070 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_B.parquet
+2026-06-04 04:37:59,088 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_C.parquet
+2026-06-04 04:37:59,107 | INFO | Cache hit, skip extraction: frame_features_20251125_session3_D.parquet
+2026-06-04 04:37:59,128 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_A.parquet
+2026-06-04 04:37:59,147 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_B.parquet
+2026-06-04 04:37:59,168 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_C.parquet
+2026-06-04 04:37:59,186 | INFO | Cache hit, skip extraction: frame_features_20251125_session4_D.parquet
+2026-06-04 04:38:01,063 | INFO | Loaded existing l3_feature_table.csv (1287 rows). Set FORCE_REAGGREGATE=True to rebuild.
+2026-06-04 04:38:02,476 | INFO | QC: total=1287 valid=1274 excluded=13
+2026-06-04 04:38:02,659 | INFO | Loaded existing l3_feature_table_with_z.csv. Set FORCE_RESTANDARDIZE=True to rebuild.
+2026-06-04 04:38:02,694 | INFO | PCA disabled: clustering on 32 raw z-features
+2026-06-04 04:38:02,695 | INFO | Clustering input: 1274 rows x 32 dims
+2026-06-04 04:38:03,443 | INFO | K=2 BIC=83762.4 AIC=83098.1 sil=0.217 min_ratio=0.319
+2026-06-04 04:38:04,343 | INFO | K=3 BIC=75087.1 AIC=74088.1 sil=0.063 min_ratio=0.157
+2026-06-04 04:38:05,173 | INFO | K=4 BIC=59868.5 AIC=58534.7 sil=-0.023 min_ratio=0.116
+2026-06-04 04:38:06,183 | INFO | K=5 BIC=48813.0 AIC=47144.4 sil=-0.067 min_ratio=0.093
+2026-06-04 04:38:07,235 | INFO | K=6 BIC=42234.7 AIC=40231.4 sil=-0.091 min_ratio=0.071
+2026-06-04 04:38:08,378 | INFO | K=7 BIC=41179.6 AIC=38841.6 sil=-0.096 min_ratio=0.059
+2026-06-04 04:38:09,717 | INFO | K=8 BIC=37318.5 AIC=34645.7 sil=-0.118 min_ratio=0.045
+2026-06-04 04:38:12,635 | INFO | Stability K=2 mean_ARI=0.851
+2026-06-04 04:38:15,161 | INFO | Stability K=3 mean_ARI=0.784
+2026-06-04 04:38:18,024 | INFO | Stability K=4 mean_ARI=0.594
+2026-06-04 04:38:21,608 | INFO | Stability K=5 mean_ARI=0.636
+2026-06-04 04:38:25,062 | INFO | Stability K=6 mean_ARI=0.689
+2026-06-04 04:38:28,962 | INFO | Stability K=7 mean_ARI=0.603
+2026-06-04 04:38:33,484 | INFO | Stability K=8 mean_ARI=0.539
+2026-06-04 04:38:33,512 | WARNING | Loaded GMM was trained on 16 features but input now has 32 (feature set changed) -> refitting.
+2026-06-04 04:38:34,216 | INFO | Fitted & saved final GMM (K=3) on raw z input
+2026-06-04 04:38:34,222 | INFO | Assigned clusters. sizes={'C2': 562, 'C3': 512, 'C1': 200}
+2026-06-04 04:38:35,043 | INFO |   C1 representatives span 5 distinct videos/people
+2026-06-04 04:38:35,045 | INFO |   C2 representatives span 5 distinct videos/people
+2026-06-04 04:38:35,047 | INFO |   C3 representatives span 5 distinct videos/people
+2026-06-04 04:38:35,048 | INFO | Saved cluster summaries & 15 representatives
+2026-06-04 04:38:36,540 | INFO | Saved l3_mapping.csv (1287 rows) & l3_mapping_wide.csv (429 rows)
+2026-06-04 04:38:38,624 | INFO | Saved l3_config.json

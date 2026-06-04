@@ -1,0 +1,17 @@
+﻿date,session,n_blocks,block_order,expected_order,order_ok,warning
+20220117,session1,6,A->C->B->D->C->A,A->C->B->D->C->A,True,
+20220117,session2,6,A->C->B->D->C->A,A->C->B->D->C->A,True,
+20220117,session3,6,A->C->B->D->C->A,A->C->B->D->C->A,True,
+20220117,session4,6,A->C->B->D->C->A,A->C->B->D->C->A,True,
+20220117,session5,6,A->C->B->D->C->A,A->C->B->D->C->A,True,
+20220117,session6,6,A->C->B->D->C->A,A->C->B->D->C->A,True,
+20220225,session1,6,A->C->B->D->A->C,A->C->B->D->C->A,False,order_mismatch
+20220225,session2,6,A->C->B->D->A->C,A->C->B->D->C->A,False,order_mismatch
+20220227,session1,6,A->C->B->D->A->C,A->C->B->D->C->A,False,order_mismatch
+20220227,session2,6,A->C->B->D->A->C,A->C->B->D->C->A,False,order_mismatch
+20220227,session3,6,A->C->B->D->A->C,A->C->B->D->C->A,False,order_mismatch
+20220227,session4,6,A->C->B->D->A->C,A->C->B->D->C->A,False,order_mismatch
+20251125,session1,6,A->C->B->D->A->C,A->C->B->D->C->A,False,order_mismatch
+20251125,session2,6,A->C->B->D->A->C,A->C->B->D->C->A,False,order_mismatch
+20251125,session3,6,A->C->B->D->A->C,A->C->B->D->C->A,False,order_mismatch
+20251125,session4,6,A->C->B->D->A->C,A->C->B->D->C->A,False,order_mismatch
